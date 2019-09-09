@@ -9,7 +9,8 @@ This wiki hosts our Kickstarters. Below will go the links to each project's Gith
 ## Proposed Projects
 
 ### Instructions
-1. Create a new page by clicking on the New Page button up and to the right.
+1. Create a new page by clicking on the New Page button up and to the right or click on this link:
+https://github.com/cs428TAs/f2019/wiki/_new
 2. Set the title of your new page to your project name, and entered on the main body more detail.
 3. Click the 'Save Page' button at the bottom of your new page.
 4. Come back to this page and click on the 'Edit Page' button up and to the right.
@@ -19,7 +20,7 @@ This wiki hosts our Kickstarters. Below will go the links to each project's Gith
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
 ### Links to Proposed Projects
-https://github.com/cs428TAs/f2019/wiki/_new
+
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
