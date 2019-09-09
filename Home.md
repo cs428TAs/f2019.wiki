@@ -19,6 +19,12 @@ https://github.com/cs428TAs/f2019/wiki/_new
 
 After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
 
+Notes
+
+1 Please update the number when you add your proposal.
+
+2 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
+
 ### Links to Proposed Projects
 
 
