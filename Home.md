@@ -24,5 +24,5 @@ After the deadline for proposals are in, students will put their names on lists 
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1  | [[Joseph's Proposal Example]]                     | 0
+1  | [[Frasgird: Defying the Endtimes]]                     | 0
 
