@@ -30,5 +30,5 @@ Notes
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1  | [[Frasgird: Defying the Endtimes]]                     | 0
-1  | [[My Dream Project]]                     | 1
+1  | [[Frasgird: Defying the Endtimes]]                     | 1
+1  | [[My Dream Project]]                     | 2
