@@ -18,6 +18,3 @@ The main features would be:
 * Weekly reports on your dating life
 * Map the locations you went on dates with a person and see pictures from said events
 * History of your dating life available at your disposal!
-
-# Interested individuals
-1. 
