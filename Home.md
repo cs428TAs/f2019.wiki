@@ -37,3 +37,4 @@ Notes
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]] | 1
+8   | [[L.H.F. M.U.D.]]                                 | 1
