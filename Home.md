@@ -31,7 +31,7 @@ Notes
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird: Defying the Endtimes]]                | 1
-2   | [[Where Can I Watch site]]                        | 3
+2   | [[Where Can I Watch site]]                        | 4
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 1
 4   | [[Datebook]]                                      | 1
 5   | [[SpeakPoet]]                                     | 1
