@@ -1,0 +1,1 @@
+Platform for writing poetry/songs/raps with a built in thesaurus, dictionary, and random word/idea generator (all from APIs). Users can then share and read/view others' art.
