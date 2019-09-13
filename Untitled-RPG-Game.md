@@ -1,0 +1,3 @@
+I think it would be fun to create some sort of RPG game. The actual mechanics would be up to a group decision (action rpg, turn based, etc.), and the scope of the project would be up for a vote as well. My main goal is for this to be a well designed and organized project that sticks to it's specs and turns out to be a good 4 month project.
+
+As for the development environment, Unity is really easy to learn and C# is basically Java, so I think group members would be able to pick up these technologies easily if they haven't used them before. These are also up to being changed as well.
