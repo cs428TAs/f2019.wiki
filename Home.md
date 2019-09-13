@@ -30,7 +30,7 @@ Notes
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-1   | [[Frasgird: Defying the Endtimes]]                | 1
+1   | [[Frasgird: Defying the Endtimes]]                | 2
 2   | [[Where Can I Watch site]]                        | 5
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 1
 4   | [[Datebook]]                                      | 2
@@ -39,3 +39,4 @@ Notes
 7   | [[Pokemon Desktop Game]] | 1
 8   | [[L.H.F. M.U.D.]]                                 | 1
 9   | [[Meal Planner]]                                 | 1
+10  | [[GasMap]]                                        |1
