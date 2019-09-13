@@ -5,4 +5,4 @@ Sometimes cooking is a pain just because you don't know what to make or don't ha
 There are plenty of extra features that could be added in after the basic functionality such as suggestions on how to prepare the food, variations on the meal, users could save meals that they liked so that they are planned again (and probably have a setting for how often to repeat meals), and they could delete meals that they didn't like so they do not get planned again. This app could grow a lot... 
 
 ### IDE
-There are many ways to implement this, it will depend on the group members skill. We could use Java (Android Studio), React, C# on Visual Studio, python, etc.
+There are many ways to implement this, it will depend on the group members skills. We could use Java (Android Studio), React, C# on Visual Studio, python, etc.
