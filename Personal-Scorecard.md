@@ -1,0 +1,10 @@
+One of my professors shared how he keeps a personal scorecard. His scorecard includes daily goals like exercising, reading scriptures, reading a book to his daughters at night, and a couple other things. Every day before bed he would check off the things on his scorecard that he had accomplished that day in a little notebook. The act of checking it off made him accountable and helped him to do those important things every day. He could also go back and look at how he had done during the past week or month by flipping back in his notebook. 
+
+The idea for this project is to create a personal scorecard app. People can put 4-7 things that they want to be accountable for every day, and each day they can check off whether or not they did those things. When they wake up the next morning the app has a fresh page with all goals unchecked so they can start again. They can scroll back and see previous days, or maybe even look at a calendar view to see how they did for a month. They could add new goals or remove goals from their scorecard as well. 
+
+This could be an android app with text fields and checkboxes and we could store the scorecard history in the app. 
+
+Possible extras:
+- backend server with accounts and data storage
+- log in with google to create an account and sync to cloud
+- not only offer check boxes but also text input fields or number input fields for each goal
