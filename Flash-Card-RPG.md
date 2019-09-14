@@ -1,0 +1,11 @@
+The problem with most learning games is that they're designed with learning first, and fun second. Usually they end up just feeling like chores, but with a scoreboard. The idea behind Flash Card RPG is that we would instead modify an existing open-source game so that it prompts the user with a flash card whenever certain events are triggered. For example, perhaps whenever the user would deal damage they are given a multiple-choice question. If they get the question right, their damage is doubled. If they get the question wrong, their damage is halved.
+
+[Shattered Pixel Dungeon](https://github.com/00-Evan/shattered-pixel-dungeon) is licensed under GPL v3, and is easy to build. It's also a very fun game with 4.9 stars on the Google Play store and tens of thousands of downloads. This is likely what we would be modifying.
+
+[The Battle for Wesnoth](https://www.wesnoth.org/) is another fun, open-source game we could consider. It's written in C++ and is designed primarily for the desktop.
+
+Features:
+* Import flash card decks (likely from either .csv files or Anki decks)
+* User is prompted with a flash card whenever certain game events happen
+* The user is prompted less often with problems they get right and more often with problems they get wrong
+* The game is directly influenced by whether or not the user got the problem right
