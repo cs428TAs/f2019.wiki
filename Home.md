@@ -38,9 +38,10 @@ Notes
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]] | 1
 8   | [[L.H.F. M.U.D.]]                                 | 2
-9   | [[Meal Planner]]                                 | 2
-10  | [[GasMap]]                                        |1
+9   | [[Meal Planner]]                                  | 2
+10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 2
-12  | [[Untitled RPG Game]]                            | 1
-13  | [[Time Budget]]                                  | 2
+12  | [[Untitled RPG Game]]                             | 1
+13  | [[Time Budget]]                                   | 2
 14  | [[Interview Practice App]]                        | 1
+15  | [[Data Visualization]]                            | 1
