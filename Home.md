@@ -44,6 +44,6 @@ Notes
 12  | [[Untitled RPG Game]]                             | 3
 13  | [[Time Budget]]                                   | 4
 14  | [[Interview Practice App]]                        | 1
-15  | [[Data Visualization]]                            | 2
+15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 1
 17  | [[Flash Card RPG]]                                | 3
