@@ -41,7 +41,7 @@ Notes
 9   | [[Meal Planner]]                                  | 2
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 2
-12  | [[Untitled RPG Game]]                             | 1
+12  | [[Untitled RPG Game]]                             | 2
 13  | [[Time Budget]]                                   | 4
 14  | [[Interview Practice App]]                        | 1
 15  | [[Data Visualization]]                            | 2
