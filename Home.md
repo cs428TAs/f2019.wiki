@@ -32,7 +32,7 @@ Notes
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird: Defying the Endtimes]]                | 4
 2   | [[Where Can I Watch site]]                        | 5
-3   | [[Infinite Jest: The Ultimate Joke Site]]         | 2
+3   | [[Infinite Jest: The Ultimate Joke Site]]         | 3
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
