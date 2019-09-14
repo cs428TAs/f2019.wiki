@@ -36,7 +36,7 @@ Notes
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
-7   | [[Pokemon Desktop Game]] | 1
+7   | [[Pokemon Desktop Game]] | 2
 8   | [[L.H.F. M.U.D.]]                                 | 2
 9   | [[Meal Planner]]                                  | 2
 10  | [[GasMap]]                                        | 1
