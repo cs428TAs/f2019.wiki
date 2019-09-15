@@ -46,4 +46,4 @@ Notes
 14  | [[Interview Practice App]]                        | 2
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 2
-17  | [[Flash Card RPG]]                                | 3
+17  | [[Flash Card RPG]]                                | 4
