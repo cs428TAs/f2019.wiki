@@ -47,3 +47,4 @@ Notes
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 2
 17  | [[Flash Card RPG]]                                | 4
+18  | [[Automatic Class Schedule Creator]]              | 1
