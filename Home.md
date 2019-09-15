@@ -36,14 +36,14 @@ Notes
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
-7   | [[Pokemon Desktop Game]] | 2
-8   | [[L.H.F. M.U.D.]]                                 | 4
+7   | [[Pokemon Desktop Game]]                          | 1
+8   | [[L.H.F. M.U.D.]]                                 | 5
 9   | [[Meal Planner]]                                  | 3
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 2
 12  | [[Untitled RPG Game]]                             | 3
-13  | [[Time Budget]]                                   | 5
-14  | [[Interview Practice App]]                        | 1
+13  | [[Time Budget]]                                   | 6
+14  | [[Interview Practice App]]                        | 2
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 2
 17  | [[Flash Card RPG]]                                | 3
