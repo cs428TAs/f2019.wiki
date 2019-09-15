@@ -45,5 +45,5 @@ Notes
 13  | [[Time Budget]]                                   | 4
 14  | [[Interview Practice App]]                        | 1
 15  | [[Data Visualization]]                            | 3
-16  | [[Gym Queue]]                                     | 1
+16  | [[Gym Queue]]                                     | 2
 17  | [[Flash Card RPG]]                                | 3
