@@ -45,6 +45,6 @@ Notes
 13  | [[Time Budget]]                                   | 6
 14  | [[Interview Practice App]]                        | 2
 15  | [[Data Visualization]]                            | 3
-16  | [[Gym Queue]]                                     | 3
+16  | [[Gym Queue]]                                     | 4
 17  | [[Flash Card RPG]]                                | 6
 18  | [[Automatic Class Schedule Creator]]              | 2
