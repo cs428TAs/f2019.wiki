@@ -32,13 +32,13 @@ Notes
 ----|---------------------------------------------------|----------------------------
 1   | [[Frasgird: Defying the Endtimes]]                | 4
 2   | [[Where Can I Watch site]]                        | 6
-3   | [[Infinite Jest: The Ultimate Joke Site]]         | 4
+3   | [[Infinite Jest: The Ultimate Joke Site]]         | 5
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 1
 8   | [[L.H.F. M.U.D.]]                                 | 5
-9   | [[Meal Planner]]                                  | 3
+9   | [[Meal Planner]]                                  | 4
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 2
 12  | [[Untitled RPG Game]]                             | 3
@@ -46,5 +46,6 @@ Notes
 14  | [[Interview Practice App]]                        | 2
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 4
-17  | [[Flash Card RPG]]                                | 6
+17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 2
+19  | [[Work Shift Organizer]]                          | 1
