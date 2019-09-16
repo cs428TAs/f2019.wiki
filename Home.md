@@ -46,9 +46,9 @@ Notes
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 5
-16  | [[Gym Queue]]                                     | 7
-17  | [[Flash Card RPG]]                                | 9
-18  | [[Automatic Class Schedule Creator]]              | 8
+16  | [[Gym Queue]]                                     | 8
+17  | [[Flash Card RPG]]                                | 10
+18  | [[Automatic Class Schedule Creator]]              | 9
 19  | [[Work Shift Organizer]]                          | 4
 20  | [[Ride the Music]]                                | 4
 21  | [[Doctor Patient Lookup]]                         | 2
