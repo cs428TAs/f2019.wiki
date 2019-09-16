@@ -36,7 +36,7 @@ Notes
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 3
-6   | [[/r/aww viewer]]                                 | 1
+6   | [[/r/aww viewer]]                                 | 2
 7   | [[Pokemon Desktop Game]]                          | 5
 8   | [[L.H.F. M.U.D.]]                                 | 7
 9   | [[Meal Planner]]                                  | 8
