@@ -32,20 +32,20 @@ Notes
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
 1   | [[Frasgird: Defying the Endtimes]]                | 4
-2   | [[Where Can I Watch site]]                        | 6
+2   | [[Where Can I Watch site]]                        | 7
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 5
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 1
 8   | [[L.H.F. M.U.D.]]                                 | 5
-9   | [[Meal Planner]]                                  | 4
+9   | [[Meal Planner]]                                  | 5
 10  | [[GasMap]]                                        | 1
-11  | [[Personal Scorecard]]                            | 3
+11  | [[Personal Scorecard]]                            | 4
 12  | [[Untitled RPG Game]]                             | 3
-13  | [[Time Budget]]                                   | 8
+13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
-15  | [[Data Visualization]]                            | 3
+15  | [[Data Visualization]]                            | 4
 16  | [[Gym Queue]]                                     | 6
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 4
