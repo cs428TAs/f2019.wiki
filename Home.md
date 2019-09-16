@@ -31,7 +31,7 @@ Notes
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
-1   | [[Frasgird: Defying the Endtimes]]                | 4
+1   | [[Frasgird: Defying the Endtimes]]                | 5
 2   | [[Where Can I Watch site]]                        | 8
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
@@ -42,7 +42,7 @@ Notes
 9   | [[Meal Planner]]                                  | 7
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 5
-12  | [[Untitled RPG Game]]                             | 4
+12  | [[Untitled RPG Game]]                             | 5
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 5
