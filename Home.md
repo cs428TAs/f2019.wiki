@@ -41,7 +41,7 @@ Notes
 8   | [[L.H.F. M.U.D.]]                                 | 7
 9   | [[Meal Planner]]                                  | 8
 10  | [[GasMap]]                                        | 1
-11  | [[Personal Scorecard]]                            | 7
+11  | [[Personal Scorecard]]                            | 8
 12  | [[Untitled RPG Game]]                             | 7
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
