@@ -37,12 +37,12 @@ Notes
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
-7   | [[Pokemon Desktop Game]]                          | 1
+7   | [[Pokemon Desktop Game]]                          | 2
 8   | [[L.H.F. M.U.D.]]                                 | 5
 9   | [[Meal Planner]]                                  | 5
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 4
-12  | [[Untitled RPG Game]]                             | 3
+12  | [[Untitled RPG Game]]                             | 4
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 4
