@@ -30,7 +30,7 @@ Notes
 
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
-0   | [[Stick]]                                         | 1
+0   | [[Stick]]                                         | 2
 1   | [[Frasgird: Defying the Endtimes]]                | 6
 2   | [[Where Can I Watch site]]                        | 10
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
