@@ -32,7 +32,7 @@ Notes
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
 1   | [[Frasgird: Defying the Endtimes]]                | 4
-2   | [[Where Can I Watch site]]                        | 7
+2   | [[Where Can I Watch site]]                        | 8
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 5
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
@@ -46,8 +46,8 @@ Notes
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 4
-16  | [[Gym Queue]]                                     | 6
+16  | [[Gym Queue]]                                     | 7
 17  | [[Flash Card RPG]]                                | 7
-18  | [[Automatic Class Schedule Creator]]              | 4
+18  | [[Automatic Class Schedule Creator]]              | 5
 19  | [[Work Shift Organizer]]                          | 2
 20  | [[Ride the Music]]                                | 3
