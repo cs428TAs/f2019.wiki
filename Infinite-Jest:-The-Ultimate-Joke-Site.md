@@ -2,6 +2,7 @@
 
 * Morgan Busch
 * Jared Hammon
+* Hector Lopez
 
 ## Project Description
 
