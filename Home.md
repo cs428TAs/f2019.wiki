@@ -42,10 +42,10 @@ Notes
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 3
 12  | [[Untitled RPG Game]]                             | 3
-13  | [[Time Budget]]                                   | 7
+13  | [[Time Budget]]                                   | 8
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 3
-16  | [[Gym Queue]]                                     | 5
+16  | [[Gym Queue]]                                     | 6
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 3
 19  | [[Work Shift Organizer]]                          | 1
