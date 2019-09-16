@@ -53,4 +53,4 @@ Notes
 20  | [[Ride the Music]]                                | 3
 21  | [[Doctor Patient Lookup]]                         | 2
 22  | [[Swipe Soundboard]]                              | 3
-22  | [[The Power of Buildings (A Narrative Game)]] | 1
+22  | [[The Power of Buildings (Narrative Game)]] | 1
