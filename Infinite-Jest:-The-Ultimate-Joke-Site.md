@@ -1,3 +1,9 @@
+## Team Members
+
+* Morgan Busch
+
+## Project Description
+
 A user-curated website to gather, rank, and present the world's best jokes. Where else can you find a serious collection of puns, dad jokes, and Laffy Taffy riddles?
 
 Site users can submit new jokes, rate submitted jokes, and browse through existing jokes randomly, by date, or working your way down from the best (or up from the worst).
