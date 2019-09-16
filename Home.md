@@ -50,4 +50,4 @@ Notes
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 4
 19  | [[Work Shift Organizer]]                          | 2
-20  | [[Ride the Music]]                                | 2
+20  | [[Ride the Music]]                                | 3
