@@ -31,14 +31,14 @@ Notes
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
-1   | [[Frasgird: Defying the Endtimes]]                | 4
-2   | [[Where Can I Watch site]]                        | 10
+1   | [[Frasgird: Defying the Endtimes]]                | 5
+2   | [[Where Can I Watch site]]                        | 11
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
-5   | [[SpeakPoet]]                                     | 3
+5   | [[SpeakPoet]]                                     | 4
 6   | [[/r/aww viewer]]                                 | 2
 7   | [[Pokemon Desktop Game]]                          | 5
-8   | [[L.H.F. M.U.D.]]                                 | 7
+8   | [[L.H.F. M.U.D.]]                                 | 8
 9   | [[Meal Planner]]                                  | 8
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 8
@@ -50,7 +50,7 @@ Notes
 17  | [[Flash Card RPG]]                                | 10
 18  | [[Automatic Class Schedule Creator]]              | 9
 19  | [[Work Shift Organizer]]                          | 4
-20  | [[Ride the Music]]                                | 4
+20  | [[Ride the Music]]                                | 5
 21  | [[Doctor Patient Lookup]]                         | 2
 22  | [[Swipe Soundboard]]                              | 4
 23  | [[The Power of Buildings (Narrative Game)]]       | 3
