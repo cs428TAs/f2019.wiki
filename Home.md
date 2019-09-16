@@ -31,8 +31,8 @@ Notes
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
-1   | [[Frasgird: Defying the Endtimes]]                | 5
-2   | [[Where Can I Watch site]]                        | 8
+1   | [[Frasgird: Defying the Endtimes]]                | 6
+2   | [[Where Can I Watch site]]                        | 9
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 2
@@ -48,7 +48,7 @@ Notes
 15  | [[Data Visualization]]                            | 5
 16  | [[Gym Queue]]                                     | 7
 17  | [[Flash Card RPG]]                                | 9
-18  | [[Automatic Class Schedule Creator]]              | 7
+18  | [[Automatic Class Schedule Creator]]              | 8
 19  | [[Work Shift Organizer]]                          | 4
 20  | [[Ride the Music]]                                | 4
 21  | [[Doctor Patient Lookup]]                         | 2
