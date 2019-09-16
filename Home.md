@@ -51,5 +51,5 @@ Notes
 18  | [[Automatic Class Schedule Creator]]              | 6
 19  | [[Work Shift Organizer]]                          | 3
 20  | [[Ride the Music]]                                | 3
-21  | [[Doctor Patient Lookup]]                         | 1
-22  | [[Swipe Soundboard]]                              | 1
+21  | [[Doctor Patient Lookup]]                         | 2
+22  | [[Swipe Soundboard]]                              | 2
