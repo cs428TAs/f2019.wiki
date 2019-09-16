@@ -41,7 +41,7 @@ Notes
 8   | [[L.H.F. M.U.D.]]                                 | 7
 9   | [[Meal Planner]]                                  | 7
 10  | [[GasMap]]                                        | 1
-11  | [[Personal Scorecard]]                            | 5
+11  | [[Personal Scorecard]]                            | 6
 12  | [[Untitled RPG Game]]                             | 5
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
@@ -49,7 +49,7 @@ Notes
 16  | [[Gym Queue]]                                     | 7
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 6
-19  | [[Work Shift Organizer]]                          | 3
+19  | [[Work Shift Organizer]]                          | 4
 20  | [[Ride the Music]]                                | 3
 21  | [[Doctor Patient Lookup]]                         | 2
 22  | [[Swipe Soundboard]]                              | 3
