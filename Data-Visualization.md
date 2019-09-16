@@ -1,5 +1,5 @@
 An interactive website or app to generate graphs from a given table/csv/dataset, etc.
-The main purpose would be to create a tool that would help a user be able to visually identify patterns in their data.
+The main purpose would be to create a tool that would help a user be able to visually identify patterns in their data, with professional-grade graphs.
 
 It would be best to start as simple as possible, then add features as time permits. 
 
