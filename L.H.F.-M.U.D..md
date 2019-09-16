@@ -16,3 +16,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 
 # The Team:
 Drake Foltz
+Daniel Najarro
