@@ -45,7 +45,7 @@ Notes
 12  | [[Untitled RPG Game]]                             | 4
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
-15  | [[Data Visualization]]                            | 4
+15  | [[Data Visualization]]                            | 5
 16  | [[Gym Queue]]                                     | 7
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 6
