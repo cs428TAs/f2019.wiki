@@ -39,7 +39,7 @@ Notes
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 4
 8   | [[L.H.F. M.U.D.]]                                 | 7
-9   | [[Meal Planner]]                                  | 7
+9   | [[Meal Planner]]                                  | 8
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 6
 12  | [[Untitled RPG Game]]                             | 7
