@@ -40,12 +40,12 @@ Notes
 8   | [[L.H.F. M.U.D.]]                                 | 5
 9   | [[Meal Planner]]                                  | 4
 10  | [[GasMap]]                                        | 1
-11  | [[Personal Scorecard]]                            | 2
+11  | [[Personal Scorecard]]                            | 3
 12  | [[Untitled RPG Game]]                             | 3
 13  | [[Time Budget]]                                   | 7
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 3
-16  | [[Gym Queue]]                                     | 4
+16  | [[Gym Queue]]                                     | 5
 17  | [[Flash Card RPG]]                                | 7
-18  | [[Automatic Class Schedule Creator]]              | 2
+18  | [[Automatic Class Schedule Creator]]              | 3
 19  | [[Work Shift Organizer]]                          | 1
