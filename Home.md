@@ -42,8 +42,8 @@ Notes
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 2
 12  | [[Untitled RPG Game]]                             | 3
-13  | [[Time Budget]]                                   | 6
-14  | [[Interview Practice App]]                        | 2
+13  | [[Time Budget]]                                   | 7
+14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 4
 17  | [[Flash Card RPG]]                                | 7
