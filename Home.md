@@ -35,7 +35,7 @@ Notes
 2   | [[Where Can I Watch site]]                        | 10
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
-5   | [[SpeakPoet]]                                     | 2
+5   | [[SpeakPoet]]                                     | 3
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 4
 8   | [[L.H.F. M.U.D.]]                                 | 7
