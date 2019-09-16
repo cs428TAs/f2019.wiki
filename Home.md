@@ -38,10 +38,10 @@ Notes
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 3
-8   | [[L.H.F. M.U.D.]]                                 | 6
+8   | [[L.H.F. M.U.D.]]                                 | 7
 9   | [[Meal Planner]]                                  | 7
 10  | [[GasMap]]                                        | 1
-11  | [[Personal Scorecard]]                            | 4
+11  | [[Personal Scorecard]]                            | 5
 12  | [[Untitled RPG Game]]                             | 4
 13  | [[Time Budget]]                                   | 9
 14  | [[Interview Practice App]]                        | 3
@@ -52,4 +52,4 @@ Notes
 19  | [[Work Shift Organizer]]                          | 3
 20  | [[Ride the Music]]                                | 3
 21  | [[Doctor Patient Lookup]]                         | 2
-22  | [[Swipe Soundboard]]                              | 2
+22  | [[Swipe Soundboard]]                              | 3
