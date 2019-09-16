@@ -9,3 +9,6 @@ Features:
 * User is prompted with a flash card whenever certain game events happen
 * The user is prompted less often with problems they get right and more often with problems they get wrong
 * The game is directly influenced by whether or not the user got the problem right
+
+Team:
+* Johnathan Andersen     johnathanwandersen@gmail.com
