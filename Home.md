@@ -47,6 +47,6 @@ Notes
 15  | [[Data Visualization]]                            | 3
 16  | [[Gym Queue]]                                     | 6
 17  | [[Flash Card RPG]]                                | 7
-18  | [[Automatic Class Schedule Creator]]              | 3
+18  | [[Automatic Class Schedule Creator]]              | 4
 19  | [[Work Shift Organizer]]                          | 1
 20  | [[Ride the Music]]                                | 1
