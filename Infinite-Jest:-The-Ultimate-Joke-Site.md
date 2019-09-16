@@ -1,6 +1,7 @@
 ## Team Members
 
 * Morgan Busch
+* Jared Hammon
 
 ## Project Description
 
