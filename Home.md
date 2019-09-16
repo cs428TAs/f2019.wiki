@@ -47,10 +47,10 @@ Notes
 14  | [[Interview Practice App]]                        | 3
 15  | [[Data Visualization]]                            | 5
 16  | [[Gym Queue]]                                     | 7
-17  | [[Flash Card RPG]]                                | 7
+17  | [[Flash Card RPG]]                                | 8
 18  | [[Automatic Class Schedule Creator]]              | 7
 19  | [[Work Shift Organizer]]                          | 4
 20  | [[Ride the Music]]                                | 3
 21  | [[Doctor Patient Lookup]]                         | 2
 22  | [[Swipe Soundboard]]                              | 4
-23  | [[The Power of Buildings (Narrative Game)]] | 2
+23  | [[The Power of Buildings (Narrative Game)]]       | 3
