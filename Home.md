@@ -31,7 +31,7 @@ Notes
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 1
-1   | [[Frasgird: Defying the Endtimes]]                | 6
+1   | [[Frasgird: Defying the Endtimes]]                | 5
 2   | [[Where Can I Watch site]]                        | 9
 3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
@@ -54,3 +54,4 @@ Notes
 21  | [[Doctor Patient Lookup]]                         | 2
 22  | [[Swipe Soundboard]]                              | 4
 23  | [[The Power of Buildings (Narrative Game)]]       | 3
+24  | [[Hackmaster Simulator]]                          | 1
