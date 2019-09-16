@@ -15,5 +15,5 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Actual spell-casting language?
 
 # The Team:
-Drake Foltz
-Daniel Najarro
+* Drake Foltz
+* Daniel Najarro
