@@ -39,7 +39,7 @@ Notes
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 2
 8   | [[L.H.F. M.U.D.]]                                 | 5
-9   | [[Meal Planner]]                                  | 5
+9   | [[Meal Planner]]                                  | 6
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 4
 12  | [[Untitled RPG Game]]                             | 4
@@ -49,7 +49,7 @@ Notes
 16  | [[Gym Queue]]                                     | 7
 17  | [[Flash Card RPG]]                                | 7
 18  | [[Automatic Class Schedule Creator]]              | 6
-19  | [[Work Shift Organizer]]                          | 2
+19  | [[Work Shift Organizer]]                          | 3
 20  | [[Ride the Music]]                                | 3
 21  | [[Doctor Patient Lookup]]                         | 1
 22  | [[Swipe Soundboard]]                              | 1
