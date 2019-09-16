@@ -13,3 +13,6 @@ This is inspired from stories of the elder generation, playing back in the days 
 # Extensions:
 * Start with CLI, move to GUI?
 * Actual spell-casting language?
+
+# The Team:
+Drake Foltz
