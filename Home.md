@@ -33,12 +33,12 @@ Notes
 0   | [[Stick]]                                         | 1
 1   | [[Frasgird: Defying the Endtimes]]                | 4
 2   | [[Where Can I Watch site]]                        | 8
-3   | [[Infinite Jest: The Ultimate Joke Site]]         | 7
+3   | [[Infinite Jest: The Ultimate Joke Site]]         | 8
 4   | [[Datebook]]                                      | 2
 5   | [[SpeakPoet]]                                     | 1
 6   | [[/r/aww viewer]]                                 | 1
 7   | [[Pokemon Desktop Game]]                          | 3
-8   | [[L.H.F. M.U.D.]]                                 | 5
+8   | [[L.H.F. M.U.D.]]                                 | 6
 9   | [[Meal Planner]]                                  | 7
 10  | [[GasMap]]                                        | 1
 11  | [[Personal Scorecard]]                            | 4
