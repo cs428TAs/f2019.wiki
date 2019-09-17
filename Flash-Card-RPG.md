@@ -12,3 +12,4 @@ Features:
 
 Team:
 * Johnathan Andersen     johnathanwandersen@gmail.com
+* KC Willmore            kcwillmore@gmail.com
