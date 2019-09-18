@@ -18,3 +18,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Drake Foltz
 * Daniel Najarro
 * Tristan Henderson
+* Jonathan King
