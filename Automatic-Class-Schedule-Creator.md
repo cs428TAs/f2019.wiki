@@ -1,6 +1,6 @@
 # Automatic Class Schedule Creator
 
-## Description
+## Overview
 tldr; Users give a lists of classes and other scheduled events (work) and get a list of possible schedules.
 
 Creating a class schedule can be very difficult. One has to take into account many different factors such as:
@@ -16,7 +16,7 @@ BYU hosts the list of classes by department and name for each semester. They als
 
 The frontend would be in Javascript, probably within an Angular or react framework. The backend could be in any technology, but Node or Python would probably be easiest for parsing web data.
 
-## List of Group Members:
+## Team Members:
 * Russell Fitzpatrick
 * Brandon Foley
 * Jeremy Hodges
