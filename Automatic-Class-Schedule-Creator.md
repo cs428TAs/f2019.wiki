@@ -14,3 +14,7 @@ Balancing all of these priorities to find an ideal schedule is very important, b
 BYU hosts the list of classes by department and name for each semester. They also have information on GE requirements, both of which can be easily parsed from the web.
 
 The frontend would be in Javascript, probably within an Angular or react framework. The backend could be in any technology, but Node or Python would probably be easiest for parsing web data.
+
+
+### List of Group Members:
+* Russell Fitzpatrick
