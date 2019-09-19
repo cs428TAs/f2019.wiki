@@ -19,3 +19,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Daniel Najarro
 * Tristan Henderson
 * Jonathan King
+* Spencer Hastings
