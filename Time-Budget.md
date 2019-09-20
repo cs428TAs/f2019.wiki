@@ -8,7 +8,7 @@ There's a lot of room for flexibility in this project. And the IDE and languages
 ### Team
 * Archiza, Marcelo  -   archizaalmeida1@gmail.com
 * Draughon, Tyler   -   tdraughon@gmail.com
-* Fry, Samuel       -   samfry13@byu.edu
+* Fry, Samuel       -   samuel.fry13@gmail.com
 * Hill, Kurt        -   kurtis.hill212@gmail.com
 * Kappen, Brad      -   bradkappen@gmail.com
 * Mugimu, Ammon     -   amugimu@byu.edu
