@@ -14,4 +14,4 @@ Features
 - Built-in dictionary, thesaurus, random word/idea generator, rhyme dictionary
 
 Possible Extensions
-- Include music stanza notation for music/writing
+- Include music stanza notation for music/composing
