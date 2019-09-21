@@ -3,6 +3,7 @@
 * Morgan Busch
 * Jared Hammon
 * Hector Lopez
+* Dallin Sharp
 
 ## Project Description
 
