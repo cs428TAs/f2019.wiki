@@ -15,3 +15,4 @@ Features
 
 Possible Extensions
 - Include music stanza notation for music/composing
+- Add basic chord suggestions for music/composing
