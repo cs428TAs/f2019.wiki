@@ -16,3 +16,4 @@ Team:
 * Cameron Sanchez - csanchez2237@gmail.com
 * Chandler Eady - ceady@byu.edu
 * Nathan Tucker - nathan.b.tucker@gmail.com
+* Jake Gropp - jakegropp@gmail.com
