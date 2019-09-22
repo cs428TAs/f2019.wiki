@@ -14,3 +14,4 @@ Team:
 * Johnathan Andersen     johnathanwandersen@gmail.com
 * KC Willmore - kcwillmore@gmail.com
 * Cameron Sanchez - csanchez2237@gmail.com
+* Chandler Eady - ceady@byu.edu
