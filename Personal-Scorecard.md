@@ -5,6 +5,7 @@ Team members:
 - Tanner Ostenson
 - UE Shen
 - Adam Ure
+- Jesse Williams
 
 
 One of my professors shared how he keeps a personal scorecard. His scorecard includes daily goals like exercising, reading scriptures, reading a book to his daughters at night, and a couple other things. Every day before bed he would check off the things on his scorecard that he had accomplished that day in a little notebook. The act of checking it off made him accountable and helped him to do those important things every day. He could also go back and look at how he had done during the past week or month by flipping back in his notebook. 
