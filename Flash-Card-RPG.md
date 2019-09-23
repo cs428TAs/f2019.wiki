@@ -17,3 +17,4 @@ Team:
 * Chandler Eady - ceady@byu.edu
 * Nathan Tucker - nathan.b.tucker@gmail.com
 * Jake Gropp - jakegropp@gmail.com
+* Bentley Davis - bentley@davis.fm
