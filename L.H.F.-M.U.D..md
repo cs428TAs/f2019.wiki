@@ -20,3 +20,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Tristan Henderson
 * Jonathan King
 * Spencer Hastings
+* Pearce Keesling
