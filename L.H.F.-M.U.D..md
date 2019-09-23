@@ -21,3 +21,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Jonathan King
 * Spencer Hastings
 * Pearce Keesling
+* Kendall Despain
