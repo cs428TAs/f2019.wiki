@@ -15,10 +15,10 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Actual spell-casting language?
 
 # The Team:
-* Drake Foltz
-* Daniel Najarro
-* Tristan Henderson
-* Jonathan King
-* Spencer Hastings
-* Pearce Keesling
-* Kendall Despain
+* Drake Foltz (Project Manager)
+* Daniel Najarro (User Interface Supervisor)
+* Tristan Henderson (Director of Quality Assurance)
+* Jonathan King (Architect)
+* Spencer Hastings (Lead Gameplay Designer)
+* Pearce Keesling (Back End specialist)
+* Kendall Despain (Lore/Dungeon Master)
