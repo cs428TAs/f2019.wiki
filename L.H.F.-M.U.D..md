@@ -22,4 +22,5 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Spencer Hastings (Lead Gameplay Designer)
 * Pearce Keesling (Back End specialist)
 * Kendall Despain (Lore/Dungeon Master)
+
 **titles subject to change
