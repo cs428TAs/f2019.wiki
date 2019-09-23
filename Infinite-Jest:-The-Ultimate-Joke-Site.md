@@ -4,6 +4,7 @@
 * Jared Hammon
 * Hector Lopez
 * Dallin Sharp
+* Sam Osborne
 
 ## Project Description
 
