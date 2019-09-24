@@ -31,5 +31,5 @@ Social media tie-ins to share jokes quickly and easily on Twitter, Pinterest, et
 Advanced linguistic modelling and natural language processing to determine if newly submitted jokes closely resemble existing jokes in the database (if we're bored come Thanksgiving)
 
 ## Org Chart
-
+![](https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Org%20Chart.pdf)
 
