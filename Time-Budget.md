@@ -9,7 +9,7 @@ There's a lot of room for flexibility in this project. And the IDE and languages
 * Archiza, Marcelo  -   archizaalmeida1@gmail.com     -  @marceloarchiza
 * Draughon, Tyler   -   tdraughon@gmail.com           -  @lavanmark
 * Fry, Samuel       -   samuel.fry13@gmail.com        -  @samfry13
-* Hill, Kurt        -   kurtis.hill212@gmail.com      -  @
+* Hill, Kurt        -   kurtis.hill212@gmail.com      -  @kurtishill
 * Kappen, Brad      -   bradkappen@gmail.com          -  @bradkappen
 * Mugimu, Ammon     -   amugimu@byu.edu               -  @ammon-mugimu
 * Oaks, Brennah     -   brennah.oak@gmail.com         -  @brennahoaks
