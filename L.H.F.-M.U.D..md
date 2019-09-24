@@ -17,7 +17,7 @@ This is inspired from stories of the elder generation, playing back in the days 
 # The Team:
 * Drake Foltz (Project Manager) - I come up with PBIs, keep track of tasks and generating reports, as well as hop in on the coding.
 * Daniel Najarro (User Interface Supervisor)
-* Tristan Henderson (Director of Quality Assurance)
+* Tristan Henderson (Director of Quality Assurance) Oversee official testing, log and track bugs and issues. Develop forms of automated testing.
 * Jonathan King (Architect)
 * Spencer Hastings (Lead Gameplay Designer)
 * Pearce Keesling (Back End specialist)
