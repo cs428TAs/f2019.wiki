@@ -15,7 +15,7 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Actual spell-casting language?
 
 # The Team:
-* Drake Foltz (Project Manager)
+* Drake Foltz (Project Manager) - I come up with PBIs, keep track of tasks and generating reports, as well as hop in on the coding.
 * Daniel Najarro (User Interface Supervisor)
 * Tristan Henderson (Director of Quality Assurance)
 * Jonathan King (Architect)
