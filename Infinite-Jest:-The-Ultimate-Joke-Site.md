@@ -32,4 +32,7 @@ Advanced linguistic modelling and natural language processing to determine if ne
 
 ## Org Chart
 ![](https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Org%20Chart.png)
-
+### Roles
+Project Manager -- Create deliverable files, manage communications with class instructor, compile weekly status reports.
+Chief Architect -- Make decisions on technologies and code structure.
+Full Stack Engineer -- Work with Chief Architect on code structure and complete tasks on both front end and back end.
