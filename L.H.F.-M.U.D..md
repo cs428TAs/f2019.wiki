@@ -24,3 +24,7 @@ This is inspired from stories of the elder generation, playing back in the days 
 * Kendall Despain (Lore/Dungeon Master)
 
 **titles subject to change
+
+# The Project:
+This is a private repository:
+`https://github.com/GeenDutchman/LHF-MUD.git`
