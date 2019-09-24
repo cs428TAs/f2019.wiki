@@ -27,4 +27,4 @@ This is inspired from stories of the elder generation, playing back in the days 
 
 # The Project:
 This is a private repository:
-`https://github.com/GeenDutchman/LHF-MUD.git`
+[https://github.com/GeenDutchman/LHF-MUD.git](https://github.com/GeenDutchman/LHF-MUD.git)
