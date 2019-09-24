@@ -29,3 +29,7 @@ Joke showdowns: users pick their favorite between two jokes to rank the joke of 
 Social media tie-ins to share jokes quickly and easily on Twitter, Pinterest, etc
 
 Advanced linguistic modelling and natural language processing to determine if newly submitted jokes closely resemble existing jokes in the database (if we're bored come Thanksgiving)
+
+## Org Chart
+
+
