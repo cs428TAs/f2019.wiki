@@ -16,7 +16,7 @@ This is inspired from stories of the elder generation, playing back in the days 
 
 # The Team:
 * Drake Foltz (Project Manager) - I come up with PBIs, keep track of tasks and generating reports, as well as hop in on the coding.
-* Daniel Najarro (User Interface Supervisor)
+* Daniel Najarro (Front-end Specialist) - Create client interface and make sure client can communicate with the server. 
 * Tristan Henderson (Director of Quality Assurance) Oversee official testing, log and track bugs and issues. Develop forms of automated testing.
 * Jonathan King (Architect) - Determine design choices, technical standards, and technical goals for the project. Ensure code reviews are happening, and that what's being produced matches our design. Make final technical decisions if disputes arise. Code where needed to help the team produce a quality product.
 * Spencer Hastings (Lead Gameplay Designer)
