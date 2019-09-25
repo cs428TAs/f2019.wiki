@@ -1,6 +1,6 @@
 ## Team Members
 
-* Morgan Busch
+* Morgan Busch - Chief Architect
 * Jared Hammon
 * Hector Lopez
 * Dallin Sharp
