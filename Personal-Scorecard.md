@@ -1,5 +1,5 @@
 ## Links
-- [Organizational Chart](https://www.lucidchart.com/invitations/accept/fa8ed992-340a-4083-a46d-3ea772b9d231)
+- [Organizational Chart](https://github.com/cs428TAs/f2019/wiki/Personal-Scorecard:-Organization-Chart)
 
 ## Team members:
 - Chad Applegate
