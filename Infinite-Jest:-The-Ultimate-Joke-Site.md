@@ -31,13 +31,17 @@ Social media tie-ins to share jokes quickly and easily on Twitter, Pinterest, et
 Advanced linguistic modelling and natural language processing to determine if newly submitted jokes closely resemble existing jokes in the database (if we're bored come Thanksgiving)
 
 ## Org Chart
-![](https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Org%20Chart.png)
+![](https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Org%20Chart%20(1).png)
 ### Roles
 Project Manager -- Create deliverable files, manage communications with class instructor, compile weekly status reports.
 
 Chief Architect -- Make decisions on technologies and code structure.
 
-Full Stack Engineer -- Work with Chief Architect on code structure and complete tasks on both front end and back end.
+Front End Engineer -- Work with Chief Architect on code structure, conduct user studies and demos, use VueJS to create a simple user experience. 
+
+Back End Engineer -- Work with Chief Architect on code structure, create database structure, create API in NodeJS to be accessed by the front end.
+
+All Members -- Adapt to current needs of the group, likely focusing on the back end first and then the front end later.
 
 ## Status Reports
 Week 1 - https://docs.google.com/spreadsheets/d/19PrXcXPjLv8ip7FLid59WNnTLzIL8YDXm6sS8-ABocE/edit?usp=sharing
