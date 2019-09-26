@@ -38,3 +38,6 @@ Project Manager -- Create deliverable files, manage communications with class in
 Chief Architect -- Make decisions on technologies and code structure.
 
 Full Stack Engineer -- Work with Chief Architect on code structure and complete tasks on both front end and back end.
+
+## Status Reports
+Week 1 - https://docs.google.com/spreadsheets/d/19PrXcXPjLv8ip7FLid59WNnTLzIL8YDXm6sS8-ABocE/edit?usp=sharing
