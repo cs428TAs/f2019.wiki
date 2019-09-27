@@ -16,3 +16,9 @@ Features
 Possible Extensions
 - Include music stanza notation for music/composing
 - Add basic chord suggestions for music/composing
+
+
+
+
+WEEKLY REPORTS
+Week 1: https://docs.google.com/spreadsheets/d/1XVAl4oFxwDUTGxvWUHLRG4FU9bYLHstUdYOaJqEw3IM/edit?usp=sharing
