@@ -6,6 +6,8 @@ Team Members
 * Emily Hales - Back-end Engineer - Responsible for developing the Database and back-end services
 * Adam Guymon - Back-end Engineer - Responsible for developing the Database and back-end services
 
+![](https://drive.google.com/open?id=1gtHtotBJwm1ZrvITp-rxjS7pzfl7d_RC)
+
 Platform for writing poetry/songs/raps with a built in thesaurus, dictionary, and random word/idea generator (all from APIs). Users can then share and read/view others' art.
 
 Features
