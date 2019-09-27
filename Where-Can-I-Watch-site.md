@@ -27,4 +27,4 @@ xeonocide@gmail.com
    - Communicates with QA Engineer for design reviews
 
 # Status Reports
-- [Status Report 1](https://docs.google.com/spreadsheets/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/edit#gid=1281348822)
+- [Status Report 1](https://drive.google.com/file/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/view?usp=sharing)
