@@ -1,10 +1,10 @@
 Team Members
 * Jose Alarcon - Project Manager - Responsible for facilitating the union of back-end and front-end, managing project goals, and creating reports
 * Matthew Harries - Chief Architect - Responsible for approving the technologies used in the project and overseeing the development of the back-end
-* Kristi Bresciano - Front-End Developer - Responsible for developing the front-end and UI used in the project
-* Michael Harvey - Front-End Developer - Responsible for developing the front-end and UI used in the project
-* Emily Hales - Back-end Developer - Responsible for developing the Database and back-end services
-* Adam Guymon - Back-end Developer - Responsible for developing the Database and back-end services
+* Kristi Bresciano - Front-End Engineer - Responsible for developing the front-end and UI used in the project
+* Michael Harvey - Front-End Engineer - Responsible for developing the front-end and UI used in the project
+* Emily Hales - Back-end Engineer - Responsible for developing the Database and back-end services
+* Adam Guymon - Back-end Engineer - Responsible for developing the Database and back-end services
 
 Platform for writing poetry/songs/raps with a built in thesaurus, dictionary, and random word/idea generator (all from APIs). Users can then share and read/view others' art.
 
