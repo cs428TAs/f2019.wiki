@@ -5,8 +5,6 @@ This would be a site that would use api from all popular streaming services. A u
 - Lance Leavitt
 - Torsten Gang
 
-xeonocide@gmail.com
-
 # Org Chart
 ![](https://i.imgur.com/4Ksygm2.png)
 - Alex Yancey, Project Manager/QA Engineer
