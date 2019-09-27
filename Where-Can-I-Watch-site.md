@@ -25,3 +25,6 @@ xeonocide@gmail.com
    - Usability testing
    - Communicates with Chief Architect for integrating UI with backend
    - Communicates with QA Engineer for design reviews
+
+# Status Reports
+- [Status Report 1](https://drive.google.com/drive/u/0/folders/1jiiIOS3sLMs38PvDfD4r-BoiWpLvvI_K)
