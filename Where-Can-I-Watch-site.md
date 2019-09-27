@@ -9,3 +9,19 @@ xeonocide@gmail.com
 
 # Org Chart
 ![](https://i.imgur.com/4Ksygm2.png)
+- Alex Yancey, Project Manager/QA Engineer
+   - Make status reports and create sprint goals
+   - Lead team meetings and create agendas
+   - Create test plans for new features/bug fixes and approve or send back to developers
+   - Reviews UI and design with Frontend Developer/UX Designer for QA
+   - Discusses deadlines with Chief Architect and sets goals for team
+- Lance Leavitt, Chief Architect/Backend Developer
+   - Choose technologies for development
+   - Design structure for program and lead backend development
+   - Works with Frontend Developer to integrate backend with UI
+   - Talks to Project Manager to create deadlines on development
+- Torsten Gang, Frontend Developer/UX Designer
+   - UI design of web page
+   - Usability testing
+   - Communicates with Chief Architect for integrating UI with backend
+   - Communicates with QA Engineer for design reviews
