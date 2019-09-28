@@ -14,3 +14,9 @@ Java on the backend and Flutter on the frontend.
 * Mugimu, Ammon     -   amugimu@byu.edu               -  @ammon-mugimu
 * Oaks, Brennah     -   brennah.oak@gmail.com         -  @brennahoaks
 * Szendre, Joseph   -   joseph.szendre@gmail.com      -  @jszendre
+
+### Org Chart
+<https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing>
+
+### Status Reports
+ * <https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing>
