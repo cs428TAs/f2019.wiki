@@ -30,4 +30,4 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * [Org Chart](https://drive.google.com/file/d/1hqBdDkY_aa_fL1sp8ldXC8UlQxrN4hj1/view?usp=sharing)
 
 ## Reports:
-[9/28](https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing)
+* [9/28](https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing)
