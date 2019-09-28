@@ -7,4 +7,4 @@ Team:
 * Jake Gropp - jakegropp@gmail.com
 * Bentley Davis - bentley@davis.fm
 
-![Org Chart](https://ibb.co/g46Td6k)
+![Org Chart](https://i.ibb.co/KKmqDmT/OrgChart.jpg)
