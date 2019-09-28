@@ -28,3 +28,9 @@ This is inspired from stories of the elder generation, playing back in the days 
 # The Project:
 This is a private repository:
 [https://github.com/GeenDutchman/LHF-MUD.git](https://github.com/GeenDutchman/LHF-MUD.git)
+
+# Status Reports:
+* Status Report 9/28 - TODO: link to google sheet
+
+# Deliverables:
+* Org Chart and Roles - TODO: link(s) to the items
