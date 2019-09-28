@@ -52,6 +52,6 @@ Notes
 19  | [[Work Shift Organizer]]                          | 4
 20  | [[Ride the Music]]                                | 5
 21  | [[Doctor Patient Lookup]]                         | 2
-22  | [[Swipe Soundboard]]                              | 4
+22  | [Swipe Soundboard](https://github.com/swipe-soundboard/swipe-soundboard/wiki/)                              | 4
 23  | [[The Power of Buildings (Narrative Game)]]       | 3
 24  | [[Hackmaster Simulator]]                          | 1
