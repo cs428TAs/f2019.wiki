@@ -1,0 +1,1 @@
+Week 1: [9/28/2019](https://docs.google.com/spreadsheets/d/1vMJHnS-eXW_T0__Mm_n00oHrXYr1Q_DLlc9V3pQ7weE/edit?usp=sharing)
