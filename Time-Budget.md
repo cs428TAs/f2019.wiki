@@ -2,7 +2,7 @@
 We budget our money, but really time is the most valuable commodity we have. This application will be exactly what the name implies; a budget, for time.
 Much like a normal calendar, except you block out amounts of time for general activities. Then, at the end of a day/week/month you could get reports like "You spent 70% of your time doing homework, 15% of your time sleeping, and the other 15% crying."
 
-### Language/IDE
+### Technologies
 Java on the backend and Flutter on the frontend.
 
 ### Team
