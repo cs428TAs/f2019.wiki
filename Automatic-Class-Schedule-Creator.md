@@ -24,3 +24,6 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * Jake Lee
 * Jacob Rohde
 * Brian Wheelhouse	
+
+## Reports:
+9/28 | https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing
