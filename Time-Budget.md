@@ -16,7 +16,8 @@ Java on the backend and Flutter on the frontend.
 * Szendre, Joseph   -   joseph.szendre@gmail.com      -  @jszendre
 
 ### Org Chart
-[Team Org Chart](https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing)
+ * [Team Org Chart](https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing)
+ * [Team Org Chart](https://drive.google.com/drive/folders/1aPoADZemLuB1PSG2UfL59nMC7JrROE81) 
 
 ### Status Reports
  * [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing)
