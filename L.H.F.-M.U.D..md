@@ -33,5 +33,5 @@ This is a private repository:
 * Status Report 9/28 - TODO: link to google sheet
 
 # Deliverables:
-* Org Chart and Roles - TODO: link(s) to the items
+* Roles: Listed Above
 * Org Chart: https://drive.google.com/open?id=1M1QbVifzOL_wkBOw7XKab803Nu4FS2pV
