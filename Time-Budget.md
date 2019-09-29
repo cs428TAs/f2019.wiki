@@ -7,13 +7,21 @@ Java on the backend and Flutter on the frontend.
 
 ### Team
 * Archiza, Marcelo (Backend Developer)  -   archizaalmeida1@gmail.com     -  @marceloarchiza
+    * Develop backend code to handle requests from the client and interface with the database.
 * Draughon, Tyler (Backend Architect)   -   tdraughon@gmail.com           -  @lavanmark
+    * Design and manage backend architecture. Ensure proper backend coding practices are followed.
 * Fry, Samuel (Chief/Frontend Architect)       -   samuel.fry13@gmail.com        -  @samfry13
+    * Oversee the overall design/structure of the project. Determine design choices and help make goals for the project. Frontend UI/UX decision maker.
 * Hill, Kurt (Frontend Developer)        -   kurtis.hill212@gmail.com      -  @kurtishill
+    * Develop the client for the project. Contribute frontend architectural design decisions together with Sam and Ammon. Take UI/UX decisions from Sam and turn into working client.
 * Kappen, Brad (Quality Assurance)      -   bradkappen@gmail.com          -  @bradkappen
+    * Oversee testing for both ends of the project. Produce automated tests and monitor bugs and issues within the project.
 * Mugimu, Ammon (Frontend Developer)     -   amugimu@byu.edu               -  @ammon-mugimu
+    * Develop the client for the project. Contribute frontend architectural design decisions together with Sam and Kurt. Take UI/UX decisions from Sam and turn into working client.
 * Oaks, Brennah (Project Manager)     -   brennah.oak@gmail.com         -  @brennahoaks
+    * Ensure and encourage the progress of the team. Generate the weekly reports and promote good communication among the team members.
 * Szendre, Joseph (Database/Backend Developer)   -   joseph.szendre@gmail.com      -  @jszendre
+    * Choose database for the project. Design the database schema. Write the database application code as well as be a part of other backend development.
 
 ### Org Chart
  * [Team Org Chart](https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing)
