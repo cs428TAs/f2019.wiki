@@ -34,3 +34,4 @@ This is a private repository:
 
 # Deliverables:
 * Org Chart and Roles - TODO: link(s) to the items
+* Org Chart: https://drive.google.com/open?id=1M1QbVifzOL_wkBOw7XKab803Nu4FS2pV
