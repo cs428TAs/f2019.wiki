@@ -29,9 +29,6 @@ This is inspired from stories of the elder generation, playing back in the days 
 This is a private repository:
 [https://github.com/GeenDutchman/LHF-MUD.git](https://github.com/GeenDutchman/LHF-MUD.git)
 
-# Status Reports:
-* Status Report 9/28 - TODO: link to google sheet
-
 # Deliverables:
 * Roles: Listed Above
 * Org Chart: https://drive.google.com/open?id=1M1QbVifzOL_wkBOw7XKab803Nu4FS2pV
