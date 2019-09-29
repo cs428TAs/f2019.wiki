@@ -6,14 +6,14 @@ Much like a normal calendar, except you block out amounts of time for general ac
 Java on the backend and Flutter on the frontend.
 
 ### Team
-* Archiza, Marcelo  -   archizaalmeida1@gmail.com     -  @marceloarchiza
-* Draughon, Tyler   -   tdraughon@gmail.com           -  @lavanmark
-* Fry, Samuel       -   samuel.fry13@gmail.com        -  @samfry13
-* Hill, Kurt        -   kurtis.hill212@gmail.com      -  @kurtishill
-* Kappen, Brad      -   bradkappen@gmail.com          -  @bradkappen
-* Mugimu, Ammon     -   amugimu@byu.edu               -  @ammon-mugimu
-* Oaks, Brennah     -   brennah.oak@gmail.com         -  @brennahoaks
-* Szendre, Joseph   -   joseph.szendre@gmail.com      -  @jszendre
+* Archiza, Marcelo (Backend Developer)  -   archizaalmeida1@gmail.com     -  @marceloarchiza
+* Draughon, Tyler (Backend Architect)   -   tdraughon@gmail.com           -  @lavanmark
+* Fry, Samuel (Chief/Frontend Architect)       -   samuel.fry13@gmail.com        -  @samfry13
+* Hill, Kurt (Frontend Developer)        -   kurtis.hill212@gmail.com      -  @kurtishill
+* Kappen, Brad (Quality Assurance)      -   bradkappen@gmail.com          -  @bradkappen
+* Mugimu, Ammon (Frontend Developer)     -   amugimu@byu.edu               -  @ammon-mugimu
+* Oaks, Brennah (Project Manager)     -   brennah.oak@gmail.com         -  @brennahoaks
+* Szendre, Joseph (Database/Backend Developer)   -   joseph.szendre@gmail.com      -  @jszendre
 
 ### Org Chart
  * [Team Org Chart](https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing)
