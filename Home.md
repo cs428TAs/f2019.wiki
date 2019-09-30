@@ -6,28 +6,19 @@ Welcome to the CS 428 f2019 wiki!
 
 This wiki hosts our Kickstarters. Below will go the links to each project's Github page.
 
-## Proposed Projects
+Active Projects:
 
-### Instructions
-1. Create a new page by clicking on the New Page button up and to the right or click on this link:
-https://github.com/cs428TAs/f2019/wiki/_new
-2. Set the title of your new page to your project name, and entered on the main body more detail.
-3. Click the 'Save Page' button at the bottom of your new page.
-4. Come back to this page and click on the 'Edit Page' button up and to the right.
-5. Add a new line at the bottom of the numbered list with your idea.<sup>1</sup>
-6. Link the entry mentioned in step 4 to the page created in steps 1-2.<sup>2</sup>
+[[Automatic Class Schedule Creator]] 
+[[Flash Card RPG]] 
+[[Infinite Jest: The Ultimate Joke Site]]  
+[[L.H.F. M.U.D.]]
+[[Personal Scorecard]] 
+[[SpeakPoet]] 
+[Swipe Soundboard](https://github.com/swipe-soundboard/swipe-soundboard/wiki/)  
+[[Time Budget]] 
+[[Where Can I Watch site]] 
 
-After the deadline for proposals are in, students will put their names on lists as a backers of projects, and will update the corresponding entry on the list below so it reflects the correct number of backers.
-
-Notes
-
-1 Please update the number when you add your proposal.
-
-2 Add two brackets if the page name is the same as the entry, such as: [[Name of Page]]. Or, enclose the text in single brackets and the address in parentheses, such as: [A Random Github Page](https://github.com/jmh010).
-
-### Links to Proposed Projects
-
-
+## PROPOSED PROJECTS
 *#* | Project                                           | # of interested individuals 
 ----|---------------------------------------------------|----------------------------
 0   | [[Stick]]                                         | 3
