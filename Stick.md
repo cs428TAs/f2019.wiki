@@ -1,1 +1,0 @@
-Stick™️ will move across the screen.
