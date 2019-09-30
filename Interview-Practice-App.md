@@ -1,3 +1,0 @@
-# Interview Practice App
-
-Have you ever needed to practice for an interview but not had anyone to practice with? This app aims to solve that issue. Users will be able to create an account with their LinkedIn profile and schedule dates/times when they are available to practice for an interview using video chat. They will also be able to search for other users to practice with and the app will try to find someone with similar experience or going for similar positions.
