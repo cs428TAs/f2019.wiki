@@ -8,15 +8,15 @@ This wiki hosts our Kickstarters. Below will go the links to each project's Gith
 
 Active Projects:
 
-[[Automatic Class Schedule Creator]] 
-[[Flash Card RPG]] 
-[[Infinite Jest: The Ultimate Joke Site]]  
-[[L.H.F. M.U.D.]]
-[[Personal Scorecard]] 
-[[SpeakPoet]] 
-[Swipe Soundboard](https://github.com/swipe-soundboard/swipe-soundboard/wiki/)  
-[[Time Budget]] 
-[[Where Can I Watch site]] 
+[[Automatic Class Schedule Creator]]  
+[[Flash Card RPG]]   
+[[Infinite Jest: The Ultimate Joke Site]]    
+[[L.H.F. M.U.D.]]  
+[[Personal Scorecard]]   
+[[SpeakPoet]]  
+[Swipe Soundboard](https://github.com/swipe-soundboard/swipe-soundboard/wiki/)   
+[[Time Budget]]   
+[[Where Can I Watch site]]   
 
 ## PROPOSED PROJECTS
 *#* | Project                                           | # of interested individuals 
