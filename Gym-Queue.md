@@ -1,3 +1,0 @@
-Have you ever been at the gym and wanted to use a machine/treadmill/squat rack but they were all being used? Then you see it open up, and on your way to use it someone else snags it?
-
-There's a lot of flexibility around the implementation, but I think the idea is simple. Have QR code stickers on the machines, and create an app that scans these codes, lets you know how long the queue is, and allows you to join.
