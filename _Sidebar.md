@@ -1,1 +1,0 @@
-(Automatic Class Schedule Creator)[https://github.com/cs428TAs/f2019/wiki/Automatic-Class-Schedule-Creator]
