@@ -1,6 +1,6 @@
 # Automatic Class Schedule Creator
 
-# 304 - Wiki Has Moved [Here](https://github.com/cs428TAs/f2019/wiki/Automatic-Class-Schedule-Creator)
+# 304 - Wiki Has Moved [Here](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki)
 
 ## Overview
 tldr; Users give a lists of classes and other scheduled events (work) and get a list of possible schedules.
