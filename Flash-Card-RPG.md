@@ -10,8 +10,19 @@ Features:
 * The user is prompted less often with problems they get right and more often with problems they get wrong
 * The game is directly influenced by whether or not the user got the problem right
 
-[[Team and Organization]]
+Team and Organization
+Team:
+* Johnathan Andersen     johnathanwandersen@gmail.com
+* KC Willmore - kcwillmore@gmail.com
+* Cameron Sanchez - csanchez2237@gmail.com
+* Chandler Eady - ceady@byu.edu
+* Nathan Tucker - nathan.b.tucker@gmail.com
+* Jake Gropp - jakegropp@gmail.com
+* Bentley Davis - bentley@davis.fm
 
-[[Project Status Reports]]
+![Org Chart](https://i.ibb.co/KKmqDmT/OrgChart.jpg)
+
+Project Status Reports
+Week 1: [9/28/2019](https://docs.google.com/spreadsheets/d/1vMJHnS-eXW_T0__Mm_n00oHrXYr1Q_DLlc9V3pQ7weE/edit?usp=sharing)
 
 [Project Repository](https://github.com/Cameron637/flash-card-shattered-pixel-dungeon)
