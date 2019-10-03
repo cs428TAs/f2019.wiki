@@ -1,5 +1,5 @@
 ## Links
-- [Organizational Chart](https://github.com/cs428TAs/f2019/wiki/Personal-Scorecard:-Organization-Chart)
+- [Organizational Chart](https://students.cs.byu.edu/~chadgate/org.html)
 - [Status Report #1](https://1drv.ms/x/s!ArfPWw6hJnPohuNUH97id10DIc4mjA)
 
 ## Team members:
