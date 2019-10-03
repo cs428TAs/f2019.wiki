@@ -25,7 +25,7 @@ This would be a site that would use api from all popular streaming services. A u
    - Communicates with QA Engineer for design reviews
 
 # Documents
-[Requirements Document](https://docs.google.com/document/d/15Nhyh2I0BsAy2T6hKe6gISI1V9dlW5z6HkOUHyjLdUM/edit?usp=sharing)
+- [Requirements Document](https://docs.google.com/document/d/15Nhyh2I0BsAy2T6hKe6gISI1V9dlW5z6HkOUHyjLdUM/edit?usp=sharing)
 
 # Status Reports
 - [Status Report 1](https://drive.google.com/file/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/view?usp=sharing)
