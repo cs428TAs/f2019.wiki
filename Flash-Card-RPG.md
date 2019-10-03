@@ -22,6 +22,8 @@ Team:
 
 ![Org Chart](https://i.ibb.co/KKmqDmT/OrgChart.jpg)
 
+[Project Requirements](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
+
 Project Status Reports
 Week 1: [9/28/2019](https://docs.google.com/spreadsheets/d/1vMJHnS-eXW_T0__Mm_n00oHrXYr1Q_DLlc9V3pQ7weE/edit?usp=sharing)
 
