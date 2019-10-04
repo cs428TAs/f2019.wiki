@@ -1,5 +1,6 @@
 ## Links
 - [Organizational Chart](https://students.cs.byu.edu/~chadgate/org.html)
+- [Requirements](https://students.cs.byu.edu/~chadgate/requirements.html)
 - [Status Report #1](https://1drv.ms/x/s!ArfPWw6hJnPohuNUH97id10DIc4mjA)
 
 ## Team members:
