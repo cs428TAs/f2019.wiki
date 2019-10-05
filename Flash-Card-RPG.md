@@ -31,7 +31,7 @@ Team:
 
 Week 1: [9/28/2019](https://docs.google.com/spreadsheets/d/1vMJHnS-eXW_T0__Mm_n00oHrXYr1Q_DLlc9V3pQ7weE/edit?usp=sharing)
 
-Week 2: [9/5/2019](https://docs.google.com/spreadsheets/d/1uhGxzJZxM9dJSUo2xgkAkvlep9MTGTq_Jm7Rd_IZ20E/edit?usp=sharing)
+Week 2: [10/5/2019](https://docs.google.com/spreadsheets/d/1uhGxzJZxM9dJSUo2xgkAkvlep9MTGTq_Jm7Rd_IZ20E/edit?usp=sharing)
 
 
 [**Project Repository**](https://github.com/Cameron637/flash-card-shattered-pixel-dungeon)
