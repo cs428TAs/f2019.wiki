@@ -20,7 +20,7 @@ Possible Extensions
 - Include music stanza notation for music/composing
 - Add basic chord suggestions for music/composing
 
-
+[**Project Requirements**](https://docs.google.com/document/d/1CJdTjsyVMxOag2EKq5WalctNxfXeg5kv2SbKZcrsmRY/edit?usp=sharing)
 
 
 WEEKLY REPORTS
