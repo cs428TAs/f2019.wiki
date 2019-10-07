@@ -26,5 +26,9 @@ Java on the backend and Flutter on the frontend.
 ### Org Chart
  * [Team Org Chart](https://drive.google.com/file/d/1LFg7688S1GOKgU3dF2z_Frhb6jTg9-w9/view?usp=sharing)
 
+### Requirements
+ * [Requirements Doc](https://docs.google.com/document/d/14XAe94EBcumiQX5_Z_jJ8Vax2XQQYMFR0oKFn_6AHHg/edit)
+
 ### Status Reports
  * [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing)
+ * [Week 2 Status Report](https://docs.google.com/spreadsheets/d/1tqc0Wa82axe2SxuGfiSBTalHC0Nbv7kTquiHKiuRnYc/edit?usp=sharing)
