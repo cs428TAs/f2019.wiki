@@ -34,3 +34,5 @@ All Members -- Adapt to current needs of the group, likely focusing on the back 
 Week 1 - https://docs.google.com/spreadsheets/d/19PrXcXPjLv8ip7FLid59WNnTLzIL8YDXm6sS8-ABocE/edit?usp=sharing
 
 Week 2 - https://docs.google.com/spreadsheets/d/17QG1mTPlcKFw2vlLa6OjAOhg4FV0N92G_6Go8kpr8Wc/edit?usp=sharing
+
+Week 3 - https://docs.google.com/spreadsheets/d/1ioLeHyxf8tcHd4FglM4BGfVKMpjRHmTChbquo8v4pSY/edit?usp=sharing
