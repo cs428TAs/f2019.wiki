@@ -30,6 +30,10 @@ Back End Engineer -- Work with Chief Architect on code structure, create databas
 
 All Members -- Adapt to current needs of the group, likely focusing on the back end first and then the front end later.
 
+## PERT Chart
+
+![](https://github.com/cs428TAs/f2019/blob/infinitejest/PERT%20Chart.png)
+
 ## Status Reports
 Week 1 - https://docs.google.com/spreadsheets/d/19PrXcXPjLv8ip7FLid59WNnTLzIL8YDXm6sS8-ABocE/edit?usp=sharing
 
