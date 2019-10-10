@@ -26,3 +26,9 @@ Possible Extensions
 WEEKLY REPORTS
 Week 1: https://docs.google.com/spreadsheets/d/1XVAl4oFxwDUTGxvWUHLRG4FU9bYLHstUdYOaJqEw3IM/edit?usp=sharing
 Week 2: https://docs.google.com/spreadsheets/d/1ZDZ8Rsv_yifq9X-d4JRNGrLVpjlfXqoUQXPbRZJ2P5w/edit?usp=sharing
+Week 3: https://docs.google.com/spreadsheets/d/1YWOMdfUZCTcC-G1VcTo26D0fK9j1twmdpciXXpOMAUQ/edit?usp=sharing
+
+
+
+Pert Chart: https://drive.google.com/open?id=14f3zjUdbRSRvjPKlZDQPzzNvayJNJVxe
+Gantt Chart: https://drive.google.com/open?id=1nia2h8uDEt1D1XdgYd_aumo3XUJgKMMZwRb0Rb7qPTo
