@@ -25,9 +25,9 @@ This would be a site that would use api from all popular streaming services. A u
    - Communicates with QA Engineer for design reviews
 
 # Documents
-[Requirements Document](https://docs.google.com/document/d/15Nhyh2I0BsAy2T6hKe6gISI1V9dlW5z6HkOUHyjLdUM/edit?usp=sharing)
-[PERT Chart](https://drive.google.com/open?id=1H53njnTUpkzYGu88AvVBW6iMJpr6dDhL)
-[Gantt Chart](https://drive.google.com/open?id=1T1YXvH0OHpoK9sp9wn2Ir9N4IeM3gdHB)
+- [Requirements Document](https://docs.google.com/document/d/15Nhyh2I0BsAy2T6hKe6gISI1V9dlW5z6HkOUHyjLdUM/edit?usp=sharing)
+- [PERT Chart](https://drive.google.com/open?id=1H53njnTUpkzYGu88AvVBW6iMJpr6dDhL)
+- [Gantt Chart](https://drive.google.com/open?id=1T1YXvH0OHpoK9sp9wn2Ir9N4IeM3gdHB)
 
 # Status Reports
 - [Status Report 1](https://drive.google.com/file/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/view?usp=sharing)
