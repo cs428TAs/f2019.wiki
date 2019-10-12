@@ -1,7 +1,11 @@
 ## Links
 - [Organizational Chart](https://students.cs.byu.edu/~chadgate/org.html)
 - [Requirements](https://students.cs.byu.edu/~chadgate/requirements.html)
+- [Pert Chart](https://www.lucidchart.com/documents/view/7b2b75b9-e578-42f6-82f9-46ddf662a1e1/0_0)
 - [Gantt Chart](https://1drv.ms/x/s!ArfPWw6hJnPohuN4hXulwH7uDctxcg)
+
+## Status Reports
+- [Status Report 10/5](https://1drv.ms/x/s!ArfPWw6hJnPohuN1OtOHDx5duAqA1A)
 - [Status Report 10/5](https://1drv.ms/x/s!ArfPWw6hJnPohuNWIwZijjMVNariIw)
 - [Status Report 9/28](https://1drv.ms/x/s!ArfPWw6hJnPohuNUH97id10DIc4mjA)
 
