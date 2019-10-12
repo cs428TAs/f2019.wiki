@@ -29,6 +29,11 @@ Java on the backend and Flutter on the frontend.
 ### Requirements
  * [Requirements Doc](https://docs.google.com/document/d/14XAe94EBcumiQX5_Z_jJ8Vax2XQQYMFR0oKFn_6AHHg/edit)
 
+### GANTT and PERT Charts
+ * [PERT Chart](https://drive.google.com/drive/folders/1aPoADZemLuB1PSG2UfL59nMC7JrROE81)
+ * [GANTT Chart](https://docs.google.com/spreadsheets/d/1pAhKBVTk8cE3xnrCKGvCY3QCPm-P7pHqrudZqfUcOOg/edit?usp=sharing)
+
 ### Status Reports
  * [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing)
  * [Week 2 Status Report](https://docs.google.com/spreadsheets/d/1tqc0Wa82axe2SxuGfiSBTalHC0Nbv7kTquiHKiuRnYc/edit?usp=sharing)
+ * [Week 3 Status Report](https://docs.google.com/spreadsheets/d/1FA3Sp4HRp83cyAcJWXYnzjy0dPt5Hq_qRYsn-6MSfA8/edit?usp=sharing)
