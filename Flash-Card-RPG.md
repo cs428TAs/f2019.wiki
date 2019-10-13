@@ -27,11 +27,14 @@ Team:
 [**Project Requirements**](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
 
 
+
 **Project Status Reports**
 
 Week 1: [9/28/2019](https://docs.google.com/spreadsheets/d/1vMJHnS-eXW_T0__Mm_n00oHrXYr1Q_DLlc9V3pQ7weE/edit?usp=sharing)
 
 Week 2: [10/5/2019](https://docs.google.com/spreadsheets/d/1uhGxzJZxM9dJSUo2xgkAkvlep9MTGTq_Jm7Rd_IZ20E/edit?usp=sharing)
+
+Week 3: [10/12/2019](https://docs.google.com/spreadsheets/d/1whYJtLll5pw98ZssE2eAMyKe5HPnH2Fze93PguGcb1k/edit?usp=sharing)
 
 
 [**Project Repository**](https://github.com/Cameron637/flash-card-shattered-pixel-dungeon)
