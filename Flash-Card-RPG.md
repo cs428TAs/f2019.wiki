@@ -26,7 +26,11 @@ Team:
 
 [**Project Requirements**](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
 
+**PERT and Gantt Charts**
 
+![PERT Chart](https://i.ibb.co/7W5HHKs/pert.png)
+
+![Gantt Chart](https://i.ibb.co/fFdmD5r/Gantt-Chart.png)
 
 **Project Status Reports**
 
