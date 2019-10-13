@@ -31,6 +31,7 @@ Team:
 ![PERT Chart](https://i.ibb.co/7W5HHKs/pert.png)
 
 ![Gantt Chart](https://i.ibb.co/fFdmD5r/Gantt-Chart.png)
+[Alternate Viewing for Gantt Chart](https://drive.google.com/file/d/1OlNXpUNtpYjkzd7tnPmVtxJhtpOn4U5T/view?usp=sharing)
 
 **Project Status Reports**
 
