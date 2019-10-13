@@ -31,7 +31,9 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * [Roles Document](https://docs.google.com/document/d/1k99xupH0ho0QlZxVfyFCpBXGlPfhBI1aP9PAaxfyJpQ/edit?usp=sharing)
 * [Org Chart](https://drive.google.com/file/d/1hqBdDkY_aa_fL1sp8ldXC8UlQxrN4hj1/view?usp=sharing)
 * [Requirements](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki/Requirements)
+* [PERT and Gantt Charts](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki/PERT-and-Gantt-Charts)
 
 ## Reports:
 * [9/28](https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing)
 * [10/5](https://docs.google.com/spreadsheets/d/1hSazprVp_P7nWz8rJG27xl4Fs9NSoZbVuvFpHQDGScs/edit?usp=sharing)
+* [10/12](https://docs.google.com/spreadsheets/d/1Q_fGVR7Ier7dxHJSGv9dNfvR1xyobBPdWPyWBdiKZGQ/edit?usp=sharing)
