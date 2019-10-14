@@ -35,7 +35,7 @@ This is a private repository:
 * Requirement: https://docs.google.com/document/d/1fzuieCRuC4WBe45ATBjklil10o78pfIHRywyt-6REPc/edit?usp=sharing
 * Gantt: https://docs.google.com/spreadsheets/d/1A5WaxrTPfbPXzZinVh1FBzBOpT1IZ4uUiH2GVP_jsJE/edit?usp=sharing
 * PERT: https://www.lucidchart.com/documents/edit/21acf07f-661d-4368-92ca-769d5a5eac2e/0_0?shared=true
-        https://www.lucidchart.com/documents/edit/21acf07f-661d-4368-92ca-769d5a5eac2e/0_0?shared=true
+* PERT: https://www.lucidchart.com/invitations/accept/6f524196-f9cd-424c-99f5-ba2f93a763da
 
 ## Reports
 * [28 September 2019](https://docs.google.com/spreadsheets/d/1Mg-p6pdGLUrvyq4vw9KcxoPMCrsh9DOYQxUmlolwjSo/edit?usp=sharing)
