@@ -1,3 +1,4 @@
+**Organization** _(Deliverable Week 3)_  
 Team Members
 * Jose Alarcon - Project Manager - Responsible for facilitating the union of back-end and front-end, managing project goals, and creating reports
 * Matthew Harries - Chief Architect - Responsible for approving the technologies used in the project and overseeing the development of the back-end
@@ -20,15 +21,18 @@ Possible Extensions
 - Include music stanza notation for music/composing
 - Add basic chord suggestions for music/composing
 
-[**Project Requirements**](https://docs.google.com/document/d/1CJdTjsyVMxOag2EKq5WalctNxfXeg5kv2SbKZcrsmRY/edit?usp=sharing)
 
+**WEEKLY REPORTS**  
+[Week 3](https://docs.google.com/spreadsheets/d/1XVAl4oFxwDUTGxvWUHLRG4FU9bYLHstUdYOaJqEw3IM/edit?usp=sharing)  
+[Week 4](https://docs.google.com/spreadsheets/d/1ZDZ8Rsv_yifq9X-d4JRNGrLVpjlfXqoUQXPbRZJ2P5w/edit?usp=sharing)  
+[Week 5](https://docs.google.com/spreadsheets/d/1YWOMdfUZCTcC-G1VcTo26D0fK9j1twmdpciXXpOMAUQ/edit?usp=sharing)  
 
-WEEKLY REPORTS
-Week 1: https://docs.google.com/spreadsheets/d/1XVAl4oFxwDUTGxvWUHLRG4FU9bYLHstUdYOaJqEw3IM/edit?usp=sharing
-Week 2: https://docs.google.com/spreadsheets/d/1ZDZ8Rsv_yifq9X-d4JRNGrLVpjlfXqoUQXPbRZJ2P5w/edit?usp=sharing
-Week 3: https://docs.google.com/spreadsheets/d/1YWOMdfUZCTcC-G1VcTo26D0fK9j1twmdpciXXpOMAUQ/edit?usp=sharing
+**Deliverable Week 4**  
+[Project Requirements](https://docs.google.com/document/d/1CJdTjsyVMxOag2EKq5WalctNxfXeg5kv2SbKZcrsmRY/edit?usp=sharing)
 
+**Deliverable Week 5**  
+[Pert Chart](https://drive.google.com/open?id=14f3zjUdbRSRvjPKlZDQPzzNvayJNJVxe)  
+[Gantt Chart](https://drive.google.com/open?id=1nia2h8uDEt1D1XdgYd_aumo3XUJgKMMZwRb0Rb7qPTo)  
 
-
-Pert Chart: https://drive.google.com/open?id=14f3zjUdbRSRvjPKlZDQPzzNvayJNJVxe
-Gantt Chart: https://drive.google.com/open?id=1nia2h8uDEt1D1XdgYd_aumo3XUJgKMMZwRb0Rb7qPTo
+**Deliverable Week 6**  
+[Project Architecture](https://docs.google.com/document/d/1KTRiqeqlGsa7cdGzDGHbiqJuZfNPqhFgmH309ghEIe0/edit?usp=sharing)
