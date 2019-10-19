@@ -7,8 +7,9 @@ Where can I watch is a website that lists all the websites where a given TV show
 -Will use Guidebox API to scrape the streaming service data for us.
 
 # System Architecture
-
+![](https://imgur.com/d03DIIo)
 # Front End
+![](https://imgur.com/FqMgbsB)
 The front end will have a home page that has a single searchbox. Upon searching for a video or movie users will be redirected to a dynamic page containing all the websites that the show can be watched. The webpages will be built using the React.js framework.
 
 # Back End
