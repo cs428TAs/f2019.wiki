@@ -9,6 +9,6 @@ Where can I watch is a website that lists all the websites where a given tv show
 # System Architecture
 
 # Front End
-The front end will have a home page that has a single searchbox. Open searching for a video or movie It will be built using the React framework
+The front end will have a home page that has a single searchbox. Upon searching for a video or movie users will be redirected to a dynamic page containing all the websites that the show can be watched. The webpages will be built using the React framework.
 
 # Back End
