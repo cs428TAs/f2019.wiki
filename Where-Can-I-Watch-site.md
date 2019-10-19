@@ -34,3 +34,4 @@ This would be a site that would use api from all popular streaming services. A u
 - [Status Report 1](https://drive.google.com/file/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/view?usp=sharing)
 - [Status Report 2](https://drive.google.com/file/d/1sRz4Y07o58hNG0g3V6fLFmZum8ANFGaT/view?usp=sharing)
 - [Status Report 3](https://drive.google.com/file/d/1E6XUqDHOfnpZ_VNK3XVtkPMVqSW7AI2T/view?usp=sharing)
+- [Status Report 4](https://drive.google.com/file/d/1_8M_66GGQpxnRUoErUgsuHm5XpJgpM_H/view?usp=sharing)
