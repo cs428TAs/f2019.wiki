@@ -1,14 +1,14 @@
 # Introduction
 The purpose of this document is to explain and document the architecture and design of the Where can I watch this site project. This document also explains some of our reasoning for the architecture. 
 
-Where can I watch is a website that lists all the websites where a given tv show or movie can be watched. The drive behind our design are as follows:
+Where can I watch is a website that lists all the websites where a given TV show or movie can be watched. The drive behind our design are as follows:
 -Provide a single website that directs users to websites where they can watch the shows they love.
 -Aim towards having an up to date list of all available movies and shows always available.
--Will use guidebox to scrape the data for shows for us.
+-Will use Guidebox API to scrape the streaming service data for us.
 
 # System Architecture
 
 # Front End
-The front end will have a home page that has a single searchbox. Upon searching for a video or movie users will be redirected to a dynamic page containing all the websites that the show can be watched. The webpages will be built using the React framework.
+The front end will have a home page that has a single searchbox. Upon searching for a video or movie users will be redirected to a dynamic page containing all the websites that the show can be watched. The webpages will be built using the React.js framework.
 
 # Back End
