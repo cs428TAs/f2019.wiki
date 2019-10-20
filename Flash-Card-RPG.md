@@ -23,7 +23,8 @@ Team:
 ![Org Chart](https://i.ibb.co/KKmqDmT/OrgChart.jpg)
 
 
-[**Project Requirements**](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
+**Project Requirements**
+[Last Updated 10/3](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
 
 
 **PERT and Gantt Charts**
@@ -34,7 +35,8 @@ Team:
 [Alternate Viewing for Gantt Chart](https://drive.google.com/file/d/1OlNXpUNtpYjkzd7tnPmVtxJhtpOn4U5T/view?usp=sharing)
 
 
-[**Design and Architecture Document**](https://docs.google.com/document/d/1ECee76LXf1985jTa-e01yENOHm3QhO0ZZQZgrb-rXbs/edit?usp=sharing)
+**Design and Architecture Document**
+[Last Updated 10/19](https://docs.google.com/document/d/1ECee76LXf1985jTa-e01yENOHm3QhO0ZZQZgrb-rXbs/edit?usp=sharing)
 
 
 **Project Status Reports**
