@@ -8,6 +8,7 @@ Features:
 * The user is prompted less often with problems they get right and more often with problems they get wrong
 * The game is directly influenced by whether or not the user got the problem right
 
+
 **Team and Organization**
 
 Team:
@@ -24,6 +25,7 @@ Team:
 
 [**Project Requirements**](https://docs.google.com/document/d/1jMfCUEQIE3PKM4N6IdLEehsbHrM8mpHwknhhAcgLuwM/edit?usp=sharing)
 
+
 **PERT and Gantt Charts**
 
 ![PERT Chart](https://i.ibb.co/7W5HHKs/pert.png)
@@ -31,7 +33,9 @@ Team:
 ![Gantt Chart](https://i.ibb.co/fFdmD5r/Gantt-Chart.png)
 [Alternate Viewing for Gantt Chart](https://drive.google.com/file/d/1OlNXpUNtpYjkzd7tnPmVtxJhtpOn4U5T/view?usp=sharing)
 
+
 [**Design and Architecture Document**](https://docs.google.com/document/d/1ECee76LXf1985jTa-e01yENOHm3QhO0ZZQZgrb-rXbs/edit?usp=sharing)
+
 
 **Project Status Reports**
 
