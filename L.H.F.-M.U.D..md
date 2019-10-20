@@ -36,6 +36,7 @@ This is a private repository:
 * Gantt: https://docs.google.com/spreadsheets/d/1A5WaxrTPfbPXzZinVh1FBzBOpT1IZ4uUiH2GVP_jsJE/edit?usp=sharing
 * PERT(lucid version): https://www.lucidchart.com/invitations/accept/6f524196-f9cd-424c-99f5-ba2f93a763da
 * PERT(google drive version): https://docs.google.com/document/d/1gFWN79zh2dkBJQlMWFa0QdaQiLzTnRnOqT_8hxnAQ_c/edit?usp=sharing
+* Design Document: https://slack-files.com/THUGQV27L-FP3NG73T4-b88071e1eb
 
 
 ## Reports
