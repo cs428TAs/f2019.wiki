@@ -3,6 +3,7 @@
 - [Requirements](https://students.cs.byu.edu/~chadgate/requirements.html)
 - [Pert Chart](https://www.lucidchart.com/documents/view/7b2b75b9-e578-42f6-82f9-46ddf662a1e1/0_0)
 - [Gantt Chart](https://1drv.ms/x/s!ArfPWw6hJnPohuN4hXulwH7uDctxcg)
+- [Architecture and design](https://docs.google.com/document/d/1EwUllgCS9swTl17YyaV8TJX0u07WKonIV-VIpB0jGlQ/edit?usp=sharing)
 
 ## Status Reports
 - [Status Report 10/19](https://1drv.ms/x/s!ArfPWw6hJnPohuN8vSCmwttnheCz6w)
