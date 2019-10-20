@@ -31,9 +31,7 @@ Team:
 ![Gantt Chart](https://i.ibb.co/fFdmD5r/Gantt-Chart.png)
 [Alternate Viewing for Gantt Chart](https://drive.google.com/file/d/1OlNXpUNtpYjkzd7tnPmVtxJhtpOn4U5T/view?usp=sharing)
 
-**Design and Architecture Document**
-
-Coming Soon
+[**Design and Architecture Document**](https://docs.google.com/document/d/1ECee76LXf1985jTa-e01yENOHm3QhO0ZZQZgrb-rXbs/edit?usp=sharing)
 
 **Project Status Reports**
 
