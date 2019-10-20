@@ -5,7 +5,8 @@
 - [Gantt Chart](https://1drv.ms/x/s!ArfPWw6hJnPohuN4hXulwH7uDctxcg)
 
 ## Status Reports
-- [Status Report 10/5](https://1drv.ms/x/s!ArfPWw6hJnPohuN1OtOHDx5duAqA1A)
+- [Status Report 10/19](https://1drv.ms/x/s!ArfPWw6hJnPohuN8vSCmwttnheCz6w)
+- [Status Report 10/12](https://1drv.ms/x/s!ArfPWw6hJnPohuN1OtOHDx5duAqA1A)
 - [Status Report 10/5](https://1drv.ms/x/s!ArfPWw6hJnPohuNWIwZijjMVNariIw)
 - [Status Report 9/28](https://1drv.ms/x/s!ArfPWw6hJnPohuNUH97id10DIc4mjA)
 
