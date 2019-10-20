@@ -33,6 +33,9 @@ Java on the backend and Flutter on the frontend.
  * [PERT Chart](https://drive.google.com/file/d/1lBiLJxrBDCDwsioRdh0WcJSQPGnSk3PT/view?usp=sharing)
  * [GANTT Chart](https://docs.google.com/spreadsheets/d/1pAhKBVTk8cE3xnrCKGvCY3QCPm-P7pHqrudZqfUcOOg/edit?usp=sharing)
 
+### Architecture and Design
+ * [Architecture and Design](https://docs.google.com/document/d/1xT_17DSBGLwaX80y3a6pjvUZXn9TCfwh_FqsZBwBwPA/edit?usp=sharing)
+
 ### Status Reports
  * [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing)
  * [Week 2 Status Report](https://docs.google.com/spreadsheets/d/1tqc0Wa82axe2SxuGfiSBTalHC0Nbv7kTquiHKiuRnYc/edit?usp=sharing)
