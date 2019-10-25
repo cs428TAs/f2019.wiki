@@ -29,6 +29,7 @@ This would be a site that would use api from all popular streaming services. A u
 - [PERT Chart](https://drive.google.com/open?id=1H53njnTUpkzYGu88AvVBW6iMJpr6dDhL)
 - [Gantt Chart](https://drive.google.com/open?id=1T1YXvH0OHpoK9sp9wn2Ir9N4IeM3gdHB)
 - [Architecture](https://drive.google.com/open?id=1hIb94c3lBH4zGRpUD_hBn7kERH3dZl_5FHAEx9nSpmY)
+- [Testing Plan](https://docs.google.com/document/d/1tjc8dX1Sh7w1GV4_ny5XsSLfkaWHbpLSUUB7P_ZWt_g/edit?usp=sharing)
 
 # Status Reports
 - [Status Report 1](https://drive.google.com/file/d/1FhvJwujA6LteL8os3gXMu05WKF0c1mqs/view?usp=sharing)
