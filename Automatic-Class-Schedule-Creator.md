@@ -33,9 +33,11 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * [Requirements](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki/Requirements)
 * [PERT and Gantt Charts](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki/PERT-and-Gantt-Charts)
 * [Architecture and Design](https://docs.google.com/document/d/1JdMd3H18J45Hcf5TfK5cDgTJ3Apqh4JGrAFIqgSZeHY/edit?usp=sharing)
+* [Testing/SQA](https://docs.google.com/document/d/1mxtfX0c3tJD-uIHzVq62RZmhe0cEX3rPhyn5HMBtPVk/edit?usp=sharing)
 
 ## Reports:
 * [9/28](https://docs.google.com/spreadsheets/d/1keuYz8r3Lv2MsdDqoOolF6J6LTZJcOyAOEYJcYno5LE/edit?usp=sharing)
 * [10/5](https://docs.google.com/spreadsheets/d/1hSazprVp_P7nWz8rJG27xl4Fs9NSoZbVuvFpHQDGScs/edit?usp=sharing)
 * [10/12](https://docs.google.com/spreadsheets/d/1Q_fGVR7Ier7dxHJSGv9dNfvR1xyobBPdWPyWBdiKZGQ/edit?usp=sharing)
 * [10/19](https://docs.google.com/spreadsheets/d/1w1YewCYrT4ngXKyHuUbkq6eKh7FtCwL1UsUFVGq0zKg/edit?usp=sharing)
+* [10/26](https://docs.google.com/spreadsheets/d/1JTWIpdWQ35XirV3T7QlHzkZuHbMM7QNEnl6C1KG43dg/edit?usp=sharing)
