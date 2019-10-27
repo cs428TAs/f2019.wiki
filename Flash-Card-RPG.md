@@ -36,7 +36,11 @@ Team:
 
 
 **Design and Architecture Document**
-[Last Updated 10/19](https://docs.google.com/document/d/1ECee76LXf1985jTa-e01yENOHm3QhO0ZZQZgrb-rXbs/edit?usp=sharing)
+[Last Updated 10/26](https://docs.google.com/document/d/1e7vvpl0FWLuiMjU0lgQ7Dx6p1IInBf8P-uCI0-rcl4A/edit?usp=sharing)
+
+
+**Test Plan**
+[Last Updated 10/26](https://docs.google.com/document/d/1w56n7IINNfd0KlGmphWrpizc0FSFxRurzT3JFKD75g8/edit?usp=sharing)
 
 
 **Project Status Reports**
@@ -49,5 +53,6 @@ Week 3: [10/12/2019](https://docs.google.com/spreadsheets/d/1whYJtLll5pw98ZssE2e
 
 Week 4: [10/19/2019](https://docs.google.com/spreadsheets/d/11CCoFsfCLGTXCOML9YXSf4lM-Qv9jbwcTuTvyUbh770/edit?usp=sharing)
 
+Week 5: [10/26/2019](https://docs.google.com/spreadsheets/d/1vk-WjFcW5CiEkbKs02c7JsZdXHR-ql38r5uFNizoxXs/edit?usp=sharing)
 
 [**Project Repository**](https://github.com/Cameron637/flash-card-shattered-pixel-dungeon)
