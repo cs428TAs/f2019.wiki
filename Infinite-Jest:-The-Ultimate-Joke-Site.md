@@ -51,6 +51,10 @@ https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Architectu
 Design Document
 https://docs.google.com/document/d/1xU8oBMQEr1E11nnhtVENFlVHYgwTunctYMh9U4RFRrM/edit?usp=sharing
 
+## Test Plan - Updated 10/26
+
+https://docs.google.com/document/d/1U6jxzYwZYEmqKIwF1nFw2HCBd2DPES9YVL---BTonJY/edit?usp=sharing
+
 ## Status Reports
 Week 1 - https://docs.google.com/spreadsheets/d/19PrXcXPjLv8ip7FLid59WNnTLzIL8YDXm6sS8-ABocE/edit?usp=sharing
 
