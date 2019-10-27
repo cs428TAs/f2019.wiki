@@ -36,3 +36,6 @@ Possible Extensions
 
 **Deliverable Week 6**  
 [Project Architecture](https://docs.google.com/document/d/1KTRiqeqlGsa7cdGzDGHbiqJuZfNPqhFgmH309ghEIe0/edit?usp=sharing)
+
+**Deliverable Week 7**  
+[Test Plan](https://docs.google.com/document/d/1tnKETI2vxl7a6f1Qcc9EYV7YHiGweIG0W55fMolDxBU/edit?usp=sharing)
