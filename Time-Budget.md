@@ -37,7 +37,7 @@ Java on the backend and Flutter on the frontend.
  * [Architecture and Design](https://docs.google.com/document/d/1xT_17DSBGLwaX80y3a6pjvUZXn9TCfwh_FqsZBwBwPA/edit?usp=sharing)
 
 ### Testing Documentation
- * [Testing Doc]()
+ * [Test Plan and Specifications](https://drive.google.com/file/d/1R-2Xhe3R7_T0xVW08u-UfqheDgMqX7Fn/view?usp=sharing)
 
 ### Status Reports
  * [Week 1 Status Report](https://docs.google.com/spreadsheets/d/1orBe5eNw43QwLMbwNqxaqh3CspVOMVojavT-jJiQOWc/edit?usp=sharing)
