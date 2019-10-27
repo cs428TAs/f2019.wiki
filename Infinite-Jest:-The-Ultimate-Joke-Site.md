@@ -16,6 +16,9 @@ Site users can submit new jokes, rate submitted jokes, and browse through existi
 
 https://docs.google.com/document/d/18_HyWAKiUNO7nL_ujBt13vCDMFm7s3pdjMXdeUVnO3o/edit?usp=sharing
 
+## API Specifications - Updated 10/26
+
+https://docs.google.com/document/d/12vWpoWfLLidEUxiPZKIumt3p1VSV4A-RW5SgdyEcVXI/edit?usp=sharing
 
 ## Org Chart
 ![](https://github.com/cs428TAs/f2019/blob/infinitejest/Infinite%20Jest%20Org%20Chart%20(1).png)
