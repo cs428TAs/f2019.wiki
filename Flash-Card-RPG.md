@@ -55,4 +55,6 @@ Week 4: [10/19/2019](https://docs.google.com/spreadsheets/d/11CCoFsfCLGTXCOML9YX
 
 Week 5: [10/26/2019](https://docs.google.com/spreadsheets/d/1vk-WjFcW5CiEkbKs02c7JsZdXHR-ql38r5uFNizoxXs/edit?usp=sharing)
 
+Week 6: [11/2/2019](https://docs.google.com/spreadsheets/d/1G1LOX7B6xupxlug9HKHefECtaaoDFBtZrlIKfkzuPQ8/edit?usp=sharing)
+
 [**Project Repository**](https://github.com/Cameron637/flash-card-shattered-pixel-dungeon)
