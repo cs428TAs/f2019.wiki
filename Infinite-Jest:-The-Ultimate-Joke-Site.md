@@ -65,3 +65,5 @@ Week 3 - https://docs.google.com/spreadsheets/d/1ioLeHyxf8tcHd4FglM4BGfVKMpjRHmT
 Week 4 - https://docs.google.com/spreadsheets/d/1V2hA7s00Q-fZSpzUaZNi69F1KIStnu1kC5C23pBaTkE/edit?usp=sharing
 
 Week 5 - https://docs.google.com/spreadsheets/d/1PZJgcSCTwFmSIjWylcZvjN_ul4E4Vye7PJn2ynDSyVo/edit#gid=686301471
+
+Week 6 - https://docs.google.com/spreadsheets/d/15gH0ZtBmXWQF_b0NLtGHr2ilHmXQeEMQTQZmLWIdaM4/edit#gid=686301471
