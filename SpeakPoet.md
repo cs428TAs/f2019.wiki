@@ -28,7 +28,6 @@ Possible Extensions
 [Week 4](https://docs.google.com/spreadsheets/d/1RRwYvqO8eAAV_g4sN2on6J5UFb_Rnmrdebnfy6V_U9c/edit?usp=sharing)  
 [Week 5](https://docs.google.com/spreadsheets/d/18HfByYN_p8loBTVBVOEeLhpbEsSzMnm562PvwPO2mCk/edit?usp=sharing)  
 [Week 6](https://docs.google.com/spreadsheets/d/1Xo8R_3KvV6PeVbGSgn6mEMZ9z1uQ_r6oHyw4vKwbc2I/edit?usp=sharing)
-
 [Week 7](https://docs.google.com/spreadsheets/d/1gnLLV-BIo_pUyIgPbQo0sDONAsOeyHzj3999UPA1OAg/edit?usp=sharing) 
 
 **Deliverable Week 4**  
