@@ -34,8 +34,8 @@ This is a private repository:
 * Org Chart: https://drive.google.com/open?id=1M1QbVifzOL_wkBOw7XKab803Nu4FS2pV
 * Requirement: https://docs.google.com/document/d/1fzuieCRuC4WBe45ATBjklil10o78pfIHRywyt-6REPc/edit?usp=sharing
 * Gantt: https://docs.google.com/spreadsheets/d/1A5WaxrTPfbPXzZinVh1FBzBOpT1IZ4uUiH2GVP_jsJE/edit?usp=sharing
-* PERT(lucid version): https://www.lucidchart.com/invitations/accept/6f524196-f9cd-424c-99f5-ba2f93a763da
-* PERT(google drive version): https://docs.google.com/document/d/1gFWN79zh2dkBJQlMWFa0QdaQiLzTnRnOqT_8hxnAQ_c/edit?usp=sharing
+* PERT(Complete): https://docs.google.com/document/d/1gFWN79zh2dkBJQlMWFa0QdaQiLzTnRnOqT_8hxnAQ_c/edit?usp=sharing
+* PERT(Phase 2): https://drive.google.com/file/d/1OFyE1e-HhNXHHFsksyZkjPVjUrxbkRof/view?usp=sharing
 * Design Document: https://slack-files.com/THUGQV27L-FP3NG73T4-b88071e1eb
 * Test Plan: https://docs.google.com/document/d/1OSlujCTHyU50Bz93YzRNx5bzBpE6MULb0eu_Xn_mgJQ/edit?usp=sharing
 
