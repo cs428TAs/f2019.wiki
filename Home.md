@@ -8,7 +8,7 @@ This wiki hosts our Kickstarters. Below will go the links to each project's Gith
 
 Active Projects:
 
-[Automatic Class Schedule Creator](https://github.com/cs428TAs/f2019/wiki/Automatic-Class-Schedule-Creator)   
+[Automatic Class Schedule Creator](https://github.com/jeremypleb/automatic-class-schedule-creator/wiki)   
 [[Flash Card RPG]]   
 [[Infinite Jest: The Ultimate Joke Site]]    
 [[L.H.F. M.U.D.]]  
