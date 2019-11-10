@@ -46,3 +46,4 @@ Java on the backend and Flutter on the frontend.
  * [Week 4 Status Report](https://docs.google.com/spreadsheets/d/1kOm9jK59dyvDEoVnP8I5cLZXeZxiFQhuNYJgHkdtxeU/edit#gid=0)
  * [Week 5 Status Report](https://docs.google.com/spreadsheets/d/12AAVSV6oKSUQ_kKYJgJDAPuvqcgQ9t7GBBD5g0Zrt4A/edit?usp=sharing)
  * [Week 6 Status Report](https://docs.google.com/spreadsheets/d/1ioxMInXQpQJPegqJAPJfp4Z3NtbclC6F0BYUtLSbjPU/edit?usp=sharing)
+ * [Week 7 Status Report](https://docs.google.com/spreadsheets/d/1rDEmrXkhzVWocMZQ0ZdXFJMMQZOy3WSz8Qh8gZWE0Pw/edit?usp=sharing)
