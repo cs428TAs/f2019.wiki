@@ -47,3 +47,4 @@ This is a private repository:
 * [19 October 2019](https://docs.google.com/spreadsheets/d/1L5aJSQYAnBjmERfw_Nf9AI9pDBnFVlAUbTxlyy8Ajow/edit?usp=sharing)
 * [26 October 2019](https://docs.google.com/spreadsheets/d/1iXv9pxlWJIA59LK8nrpRKTRqwuaQ_36SS3Tj8sZ26aA/edit?usp=sharing)
 * [2 November 2019](https://docs.google.com/spreadsheets/d/1Thjq_gpZdIF8nDfQAAzI4wFCqjdDsAbvFURwdlwA0Ck/edit?usp=sharing)
+* [9 November 2019](https://docs.google.com/spreadsheets/d/1ZnQyC2AVkLCKFweUaQMs17h4ouq9ZIOFmc5mngP_3fs/edit?usp=sharing)
