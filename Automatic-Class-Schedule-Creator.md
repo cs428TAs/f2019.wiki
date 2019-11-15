@@ -43,3 +43,4 @@ The frontend would be in Javascript, probably within an Angular or react framewo
 * [10/26](https://docs.google.com/spreadsheets/d/1JTWIpdWQ35XirV3T7QlHzkZuHbMM7QNEnl6C1KG43dg/edit?usp=sharing)
 * [11/2](https://docs.google.com/spreadsheets/d/1H0w7yYhq-C1VLO5UDhg-V1rj5zN-P8JimUdo5ktcDNE/edit?usp=sharing)
 * [11/9](https://docs.google.com/spreadsheets/d/16kkoQSCyQ8uAtwLq7GI7e5s4GODgDgdcFKWeuiI8kLA/edit?usp=sharing)
+* [11/16](https://docs.google.com/spreadsheets/d/1uwyWq5wZCBU1bWvxmHWxP37L1iOAhfvHhctBISfoI7Q/edit?usp=sharing)
