@@ -36,7 +36,7 @@ Team:
 
 
 **Design and Architecture Document**
-[Last Updated 10/26](https://docs.google.com/document/d/1e7vvpl0FWLuiMjU0lgQ7Dx6p1IInBf8P-uCI0-rcl4A/edit?usp=sharing)
+[Last Updated 11/11](https://docs.google.com/document/d/1e7vvpl0FWLuiMjU0lgQ7Dx6p1IInBf8P-uCI0-rcl4A/edit?usp=sharing)
 
 
 **Test Plan**
