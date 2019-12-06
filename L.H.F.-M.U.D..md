@@ -35,7 +35,7 @@ This is a private repository:
 * Requirement: https://docs.google.com/document/d/1fzuieCRuC4WBe45ATBjklil10o78pfIHRywyt-6REPc/edit?usp=sharing
 * Gantt(Phase 2): https://docs.google.com/spreadsheets/d/1A5WaxrTPfbPXzZinVh1FBzBOpT1IZ4uUiH2GVP_jsJE/edit#gid=0&range=Y15
 * PERT(Complete): https://docs.google.com/document/d/1gFWN79zh2dkBJQlMWFa0QdaQiLzTnRnOqT_8hxnAQ_c/edit?usp=sharing
-* PERT(Phase 2): https://drive.google.com/file/d/1OFyE1e-HhNXHHFsksyZkjPVjUrxbkRof/view?usp=sharing
+* PERT(Phase 2): https://drive.google.com/file/d/1y8DxzLdN1UukNeAJG1ANYhhWXWduOlM0/view?usp=sharing
 * Design Document: https://slack-files.com/THUGQV27L-FP3NG73T4-b88071e1eb
 * Test Plan: https://docs.google.com/document/d/1OSlujCTHyU50Bz93YzRNx5bzBpE6MULb0eu_Xn_mgJQ/edit?usp=sharing
 
