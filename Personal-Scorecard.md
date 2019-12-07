@@ -7,6 +7,7 @@
 - [Test Plan](https://docs.google.com/document/d/1OC98sSVwkf2bcNjThr3mcRX53jvoT8V8Tik61PzQx28/edit?usp=sharing)
 
 ## Status Reports
+- [Status Report 12/7](https://1drv.ms/x/s!ArfPWw6hJnPohuR5J7aG9rAzSKRh3g)
 - [Status Report 11/23](https://1drv.ms/x/s!ArfPWw6hJnPohuRw9NBzX5-kNcE5XQ)
 - [Status Report 11/16](https://1drv.ms/x/s!ArfPWw6hJnPohuRqlvQ_mGPk3jZzYw)
 - [Status Report 11/9](https://1drv.ms/x/s!ArfPWw6hJnPohuRTRWTti-KHUqPhmg)
