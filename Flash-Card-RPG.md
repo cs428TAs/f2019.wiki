@@ -63,7 +63,7 @@ Week 8: [11/16/2019](https://docs.google.com/spreadsheets/d/18-F1YQqAvSc6q8UgznE
 
 Week 9: [11/30/2019](https://docs.google.com/spreadsheets/d/1cMIxyU6E6O3jKmAha3aYQGmeVqY2gN0gZD1g7Dj8qzs/edit?usp=sharing)
 
-Week 10: [12/7/2019(https://docs.google.com/spreadsheets/d/1eOHhaiNuYfWUo8l34ZKtRiP4q-98MkvqdkrYbJmKsSc/edit?usp=sharing)
+Week 10: [12/7/2019](https://docs.google.com/spreadsheets/d/1eOHhaiNuYfWUo8l34ZKtRiP4q-98MkvqdkrYbJmKsSc/edit?usp=sharing)
 
 [**Project Repository (current)**](https://github.com/Cameron637/flashcard-pixel-dungeon)
 
