@@ -50,3 +50,4 @@ This is a private repository:
 * [9 November 2019](https://docs.google.com/spreadsheets/d/1ZnQyC2AVkLCKFweUaQMs17h4ouq9ZIOFmc5mngP_3fs/edit?usp=sharing)
 * [16 November 2019](https://docs.google.com/spreadsheets/d/1IP_Qo2nhhS3uugHt7qy3JiVkTpqdqjMnZbrYZJuun34/edit?usp=sharing)
 * [23 November 2019](https://docs.google.com/spreadsheets/d/1OE7xw_d9vVk3noVlA1oiSYBnJJw_6s8FJZyyxDI74k8/edit?usp=sharing)
+* [7 December 2019](https://docs.google.com/spreadsheets/d/12JdmpilSsWQprGgMtlPLPEWRuRclEuzW-lzSn7yVZnY/edit?usp=sharing)
